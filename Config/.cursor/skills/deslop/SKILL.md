@@ -8,7 +8,9 @@ description: >-
   **Auto-apply when editing LaTeX article source** (article/*.tex, manuscript
   .tex, sn-jnl drafts) and **vignettes** (vignettes/*.qmd, vignettes/*.Rmd,
   README.md, README.Rmd): rewrite prose only; leave macros, maths, \cite{},
-  \ref{}, code chunks and tables untouched. Upstream: stephenturner/skill-deslop.
+  \ref{}, code chunks and tables untouched. For manuscripts, first audits
+  claims, numbers, methods, declarations and reporting-guideline coverage,
+  flagging gaps with [CHECK] markers. Upstream: stephenturner/skill-deslop.
 disable-model-invocation: false
 ---
 
@@ -39,6 +41,26 @@ scope; do not apply the rules there.
 
 ## Workflow
 
+0. **Audit** (manuscripts only; adapted from the scientific-writing guide of
+   [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)).
+   Before touching prose, check the content and mark every problem with a
+   `[CHECK: …]` comment; never fill a gap yourself.
+   - **Claims ledger:** each claim in the abstract, introduction and
+     discussion points to a result in this paper or a `\cite{}`; flag
+     unsupported claims.
+   - **Numbers:** every number, unit and sample size in the text matches
+     the tables, figures and supplement; percentages match their
+     denominators.
+   - **Methods as performed:** no step, software or check described that
+     was not done; versions and parameters present.
+   - **Declarations:** ethics approval, consent, funding, conflicts, data
+     and code availability, and author contributions come from the authors;
+     never invent or complete them.
+   - **Inference:** association is not worded as causation; non-significance
+     is not worded as equivalence; speculation is labelled.
+   - **Reporting guideline:** name the one that matches the design (CONSORT,
+     STROBE, PRISMA, ARRIVE, TRIPOD, MIQE, ...; current version from the
+     EQUATOR Network) and flag missing items.
 1. **Detect.** Mark prose blocks that carry patterns from the catalogues:
    [references/vocabulary.md](references/vocabulary.md) (words and phrases) and
    [references/structures.md](references/structures.md) (sentence and paragraph

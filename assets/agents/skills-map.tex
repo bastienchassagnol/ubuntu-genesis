@@ -58,22 +58,29 @@
   \textbf{Script:} \texttt{search\_viz.py}};
 \node[skill, below=5mm of dvr] (roast) {\Sk{roast-my-chart}{Review a finished chart before publishing}};
 \node[refs, below=of roast] (roastr) {Uses data-visualisation \texttt{caveats.md} (55 caveats, nine sections)};
+\node[skill, below=5mm of roastr] (bio) {\Sk{bioinformatics}{Omics from counts: R first, Python for deep learning}};
+\node[refs, below=of bio] (bior) {%
+  \textbf{R:} bulk RNA-seq, single-cell (OSCA), spatial, proteomics, enrichment, annotation, Census\\[0.6mm]
+  \textbf{Python:} scvi-tools and scANVI, scVelo\\[0.6mm]
+  \textbf{Interop:} AnnData, H5AD, Zarr};
 
 % ---- Writing and review -----------------------------------------------------
-\node[skill, below=5mm of writing] (deslop) {\Sk{deslop}{Remove AI patterns from manuscripts and package docs}};
+\node[skill, below=5mm of writing] (deslop) {\Sk{deslop}{Audit claims and numbers, then remove AI patterns}};
 \node[refs, below=of deslop] (deslopr) {%
   \textbf{vocabulary:} filler words and phrases\\[0.6mm]
   \textbf{structures:} sentence and paragraph patterns\\[0.6mm]
   \textbf{examples:} before/after from papers and vignettes\\[0.6mm]
   \textbf{latex:} what to leave alone in \texttt{.tex}};
 \node[skill, below=5mm of deslopr] (review) {\Sk{peer-review}{Review a manuscript before submission}};
-\node[refs, below=of review] (reviewr) {Path A: Open ScholarPeer, local parse\\[0.6mm]
+\node[refs, below=of review] (reviewr) {Intake, claim--evidence matrix, checklist\\[0.6mm]
+  Path A: Open ScholarPeer, local parse\\[0.6mm]
   Path B: Firecrawl literature checks (public sources only)};
 
 % ---- Quarto -------------------------------------------------------------------
 \node[skill, below=5mm of quarto] (reveal) {\Sk{quarto-revealjs}{Reveal.js decks (primary slide skill)}};
 \node[refs, below=of reveal] (revealr) {%
   \textbf{core} (6): setup, syntax, title slide, backgrounds, footer, overflow\\[0.6mm]
+  \textbf{talks} (1): structure, timing, text density\\[0.6mm]
   \textbf{theme} (8): quickstart, fonts, colours, sizes, SCSS, variants\\[0.6mm]
   \textbf{layout} (7): columns, absolute, fit text, images, cards\\[0.6mm]
   \textbf{content} (6): code highlighting, plot sizing and background\\[0.6mm]
@@ -99,15 +106,15 @@
 % ---- Links ----------------------------------------------------------------------
 \foreach \c/\s in {figs/dv, writing/deslop, quarto/reveal, code/cg}
   \draw[link] (\c.south) -- (\s.north);
-\foreach \a/\b in {dv/dvr, roast/roastr, deslop/deslopr, review/reviewr,
+\foreach \a/\b in {dv/dvr, roast/roastr, bio/bior, deslop/deslopr, review/reviewr,
                    reveal/revealr, web/webr, gf/gfr, insta/instar}
   \draw[sub] (\a.south) -- (\b.north);
-\foreach \a/\b in {dvr/roast, deslopr/review, revealr/web, webr/book,
+\foreach \a/\b in {dvr/roast, roastr/bio, deslopr/review, revealr/web, webr/book,
                    cg/gf, gfr/insta}
   \draw[link] ([xshift=-25mm]\a.south) |- ([xshift=-1pt]\b.west);
 
 \node[font=\footnotesize, text=ink!70, anchor=north west, align=left]
-  at ($(figs.west |- book.south)+(0,-4mm)$)
+  at ($(figs.west |- bior.south)+(0,-4mm)$)
   {Blue: skill (\texttt{SKILL.md}). Beige: its \texttt{references/} and scripts, read on demand.
    Deployed to \texttt{\textasciitilde/.claude/skills} and \texttt{\textasciitilde/.cursor/skills} by \texttt{agent-sync}.};
 \end{tikzpicture}

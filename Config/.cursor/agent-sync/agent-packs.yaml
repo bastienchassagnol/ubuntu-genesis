@@ -31,7 +31,7 @@ packs:
       - document-extraction.mdc
       - quarto-presentations.mdc
       - data-visualisation.mdc
-      - figure-sources.mdc
+      - scientific-figures.mdc
       - graphical-models.mdc
       - latex-scientific.mdc
   quarto-only:
@@ -43,7 +43,7 @@ packs:
       - quarto-presentations.mdc
       - scientific-writing.mdc
       - token-budget.mdc
-      - figure-sources.mdc
+      - scientific-figures.mdc
       - data-visualisation.mdc
     skills:
       - quarto-revealjs

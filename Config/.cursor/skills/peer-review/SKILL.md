@@ -22,6 +22,37 @@ not quote unpublished text or identifiers.
 
 ---
 
+## Intake and evidence map (both paths)
+
+Adapted from the peer-review guide of
+[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills).
+The output is a working draft for the human reviewer, never an editorial
+decision.
+
+1. **Intake:** the user is authorised to review this manuscript; record the
+   venue, deadline, review scope (full paper, methods only, revision) and
+   any conflict of interest. Confidentiality as in the shared rules above.
+2. **Claim–evidence matrix:** list each headline claim with its location
+   and the figure, table, analysis or citation that supports it
+   (`references/checklist.md`).
+3. **Assess** design, unit of replication, statistics and uncertainty,
+   baselines, leakage and reproducibility (`statistical-modelling` rule,
+   checklist in `references/checklist.md`).
+4. **Comments:** major and minor, each with the exact location (section,
+   page, line, figure panel), the problem, why it matters, and what would
+   resolve it.
+5. **Human verification:** the reviewer reads the draft against the
+   manuscript before anything is sent.
+
+Rules:
+
+- Reporting completeness is not validity: a complete CONSORT checklist does
+  not make a design sound.
+- A non-significant test is not evidence of equivalence.
+- Never claim to have reproduced an analysis that was not run.
+
+---
+
 ## Path A — Open ScholarPeer (do this first)
 
 OSP ([open-scholar-peer](https://github.com/amirkiarafiei/open-scholar-peer), MIT)

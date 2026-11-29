@@ -5,8 +5,8 @@
    version="1.1"
    id="svg1"
    width="850.58002"
-   height="673.37469"
-   viewBox="0 0 850.58002 673.37469"
+   height="752.39331"
+   viewBox="0 0 850.58002 752.39331"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <defs
@@ -17,11 +17,11 @@
        id="path1"
        d="M 66.88193,10.65073 H -66.88193 c -2.20094,0 -3.9851,-1.78417 -3.9851,-3.98511 V -6.66562 c 0,-2.20094 1.78416,-3.98511 3.9851,-3.98511 H 66.88193 c 2.20094,0 3.9851,1.78417 3.9851,3.98511 V 6.66562 c 0,2.20094 -1.78416,3.98511 -3.9851,3.98511 z"
        style="fill:#f6f3ee;fill-opacity:1;fill-rule:nonzero;stroke:#0e4d3a;stroke-width:0.89664;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
        id="text1"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,80.566667,96.448)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,80.566667,96.446667)"><tspan
          id="tspan1"
          style="font-variant:normal;font-weight:700;font-size:9.96264px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#0e4d3a;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -31,11 +31,11 @@
        id="path2"
        d="M 226.52075,10.65073 H 92.75687 c -2.20095,0 -3.98511,-1.78417 -3.98511,-3.98511 V -6.66562 c 0,-2.20094 1.78416,-3.98511 3.98511,-3.98511 h 133.76388 c 2.20095,0 3.98511,1.78417 3.98511,3.98511 V 6.66562 c 0,2.20094 -1.78416,3.98511 -3.98511,3.98511 z"
        style="fill:#f6f3ee;fill-opacity:1;fill-rule:nonzero;stroke:#0e4d3a;stroke-width:0.89664;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
        id="text2"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,254.9,96.448)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,254.9,96.446667)"><tspan
          id="tspan2"
          style="font-variant:normal;font-weight:700;font-size:9.96264px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#0e4d3a;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -45,7 +45,7 @@
        id="path3"
        d="M 386.15956,10.12767 H 252.39569 c -2.20094,0 -3.98511,-1.78417 -3.98511,-3.98511 V -6.14256 c 0,-2.20094 1.78417,-3.98511 3.98511,-3.98511 h 133.76387 c 2.20094,0 3.98511,1.78417 3.98511,3.98511 V 6.14256 c 0,2.20094 -1.78417,3.98511 -3.98511,3.98511 z"
        style="fill:#f6f3ee;fill-opacity:1;fill-rule:nonzero;stroke:#0e4d3a;stroke-width:0.89664;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
        id="text3"
        xml:space="preserve"
@@ -58,11 +58,11 @@
        id="path4"
        d="M 548.84435,10.65073 H 412.0345 c -2.20094,0 -3.9851,-1.78417 -3.9851,-3.98511 V -6.66562 c 0,-2.20094 1.78416,-3.98511 3.9851,-3.98511 h 136.80985 c 2.20094,0 3.9851,1.78417 3.9851,3.98511 V 6.66562 c 0,2.20094 -1.78416,3.98511 -3.9851,3.98511 z"
        style="fill:#f6f3ee;fill-opacity:1;fill-rule:nonzero;stroke:#0e4d3a;stroke-width:0.89664;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
        id="text4"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,656.53333,96.448)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,656.53333,96.446667)"><tspan
          id="tspan4"
          style="font-variant:normal;font-weight:700;font-size:9.96264px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#0e4d3a;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -72,11 +72,11 @@
        id="path5"
        d="M 292.73729,63.56953 H 186.17914 c -2.20094,0 -3.98511,-1.78416 -3.98511,-3.9851 V 43.36868 c 0,-2.20094 1.78417,-3.9851 3.98511,-3.9851 h 106.55815 c 2.20094,0 3.98511,1.78416 3.98511,3.9851 v 16.21575 c 0,2.20094 -1.78417,3.9851 -3.98511,3.9851 z"
        style="fill:#0e4d3a;fill-opacity:1;fill-rule:nonzero;stroke:#0e4d3a;stroke-width:0.3985;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
        id="text5"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,357.28667,27.846667)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,357.28667,27.845333)"><tspan
          id="tspan5"
          style="font-variant:normal;font-weight:700;font-size:9.96264px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -85,31 +85,31 @@
        id="path6"
        d="M 239.4582,39.18433 V 27.84561 H 0 V 11.09904"
        style="fill:none;stroke:#568275;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
        id="path7"
        d="M 239.4582,39.18433 V 27.84561 H 159.63881 V 11.09904"
        style="fill:none;stroke:#568275;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
        id="path8"
        d="M 239.4582,39.18433 V 27.84561 h 79.81943 V 10.57599"
        style="fill:none;stroke:#568275;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
        id="path9"
        d="M 239.4582,39.18433 V 27.84561 H 480.43942 V 11.09904"
        style="fill:none;stroke:#568275;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
        id="path10"
        d="M 67.87819,-25.72076 H -67.87819 c -1.65071,0 -2.98883,-1.33812 -2.98883,-2.98884 v -37.14035 c 0,-1.65071 1.33812,-2.98883 2.98883,-2.98883 H 67.87819 c 1.65071,0 2.98883,1.33812 2.98883,2.98883 v 37.14035 c 0,1.65072 -1.33812,2.98884 -2.98883,2.98884 z"
        style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.89664;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
        id="text10"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,17.986667,143.93333)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,17.986667,143.932)"><tspan
          id="tspan10"
          style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -117,7 +117,7 @@
     <text
        id="text11"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,17.986667,160.05733)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,17.986667,160.056)"><tspan
          id="tspan11"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -126,7 +126,7 @@
     <text
        id="text12"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,17.986667,174.66933)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,17.986667,174.668)"><tspan
          id="tspan12"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -136,11 +136,11 @@
        id="path12"
        d="m 65.47285,-76.72247 h -130.9457 c -1.10048,0 -1.99256,-0.89209 -1.99256,-1.99256 v -144.0334 c 0,-1.10046 0.89208,-1.99255 1.99256,-1.99255 h 130.9457 c 1.10048,0 1.99256,0.89209 1.99256,1.99255 v 144.0334 c 0,1.10047 -0.89208,1.99256 -1.99256,1.99256 z"
        style="fill:#f6f3ee;fill-opacity:1;fill-rule:nonzero;stroke:#d9d3c7;stroke-width:0.69739;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
        id="text13"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,21.766667,210.16933)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,210.168)"><tspan
          id="tspan13"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -148,7 +148,7 @@
     <text
        id="text14"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,71.308,210.16933)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,71.308,210.168)"><tspan
          id="tspan14"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -166,7 +166,7 @@
     <text
        id="text16"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,21.766667,235.408)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,235.40667)"><tspan
          id="tspan16"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -184,7 +184,7 @@
     <text
        id="text18"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,21.766667,262.91467)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,262.91333)"><tspan
          id="tspan18"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -192,7 +192,7 @@
     <text
        id="text19"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,69.108,262.91467)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,69.108,262.91333)"><tspan
          id="tspan19"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -210,7 +210,7 @@
     <text
        id="text21"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,21.766667,288.15333)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,288.152)"><tspan
          id="tspan21"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -219,7 +219,7 @@
     <text
        id="text22"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,21.766667,303.04)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,303.03867)"><tspan
          id="tspan22"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -228,7 +228,7 @@
     <text
        id="text23"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,108.78133,303.04)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,108.78133,303.03867)"><tspan
          id="tspan23"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -236,7 +236,7 @@
     <text
        id="text24"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,21.766667,315.66)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,315.65867)"><tspan
          id="tspan24"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -245,7 +245,7 @@
     <text
        id="text25"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,21.766667,328.27867)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,328.27733)"><tspan
          id="tspan25"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -254,7 +254,7 @@
     <text
        id="text26"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,21.766667,340.89867)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,340.89733)"><tspan
          id="tspan26"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -262,7 +262,7 @@
     <text
        id="text27"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,21.766667,355.78533)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,355.784)"><tspan
          id="tspan27"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -270,7 +270,7 @@
     <text
        id="text28"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,62.988,355.78533)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,62.988,355.784)"><tspan
          id="tspan28"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -288,7 +288,7 @@
     <text
        id="text30"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,21.766667,383.292)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,383.29067)"><tspan
          id="tspan30"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -296,7 +296,7 @@
     <text
        id="text31"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,60.830667,383.292)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,60.830667,383.29067)"><tspan
          id="tspan31"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Latin Modern Mono';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -305,11 +305,11 @@
        id="path31"
        d="M 67.87819,-239.71138 H -67.87819 c -1.65071,0 -2.98883,-1.33813 -2.98883,-2.98883 v -37.14035 c 0,-1.65071 1.33812,-2.98883 2.98883,-2.98883 H 67.87819 c 1.65071,0 2.98883,1.33812 2.98883,2.98883 v 37.14035 c 0,1.6507 -1.33812,2.98883 -2.98883,2.98883 z"
        style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.89664;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
        id="text32"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,17.986667,429.25067)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,17.986667,429.24933)"><tspan
          id="tspan32"
          style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -318,7 +318,7 @@
     <text
        id="text33"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,17.986667,445.37467)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,17.986667,445.37333)"><tspan
          id="tspan33"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -336,11 +336,11 @@
        id="path34"
        d="m 65.47285,-290.71309 h -130.9457 c -1.10048,0 -1.99256,-0.89209 -1.99256,-1.99255 v -32.46566 c 0,-1.10047 0.89208,-1.99255 1.99256,-1.99255 h 130.9457 c 1.10048,0 1.99256,0.89208 1.99256,1.99255 v 32.46566 c 0,1.10046 -0.89208,1.99255 -1.99256,1.99255 z"
        style="fill:#f6f3ee;fill-opacity:1;fill-rule:nonzero;stroke:#d9d3c7;stroke-width:0.69739;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
        id="text35"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,21.766667,495.48667)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,495.48533)"><tspan
          id="tspan35"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
@@ -366,959 +366,1126 @@
     <text
        id="text38"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,21.766667,520.72533)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,520.724)"><tspan
          id="tspan38"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">sections)</tspan></text>
     <path
        id="path38"
-       d="M 227.51701,-25.72076 H 91.7606 c -1.65069,0 -2.98883,-1.33812 -2.98883,-2.98884 v -37.14035 c 0,-1.65071 1.33814,-2.98883 2.98883,-2.98883 h 135.75641 c 1.65071,0 2.98883,1.33812 2.98883,2.98883 v 37.14035 c 0,1.65072 -1.33812,2.98884 -2.98883,2.98884 z"
+       d="M 67.87819,-342.13426 H -67.87819 c -1.65071,0 -2.98883,-1.33812 -2.98883,-2.98884 v -37.18519 c 0,-1.65069 1.33812,-2.98883 2.98883,-2.98883 H 67.87819 c 1.65071,0 2.98883,1.33814 2.98883,2.98883 v 37.18519 c 0,1.65072 -1.33812,2.98884 -2.98883,2.98884 z"
        style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.89664;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
        id="text39"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,230.836,143.93333)"><tspan
+       transform="matrix(1.3333333,0,0,1.3333333,17.986667,565.87067)"><tspan
          id="tspan39"
+         style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">bioinformatics</tspan></text>
+    <text
+       id="text40"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,17.986667,581.99467)"><tspan
+         id="tspan40"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 2.9887912 0 -0.15940221 0 2.9808211 0 0 0 0 0 0 4.4871721 2.9887912"
+         y="0">Omicsfromcounts:Rfirst,</tspan></text>
+    <text
+       id="text41"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,17.986667,596.60667)"><tspan
+         id="tspan41"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 0 2.9887912 0 0 2.9808211 0 0 0 2.9887912"
+         y="0">Pythonfordeeplearning</tspan></text>
+    <path
+       id="path41"
+       d="m 65.47285,-393.18082 h -130.9457 c -1.10048,0 -1.99256,-0.89207 -1.99256,-1.99255 v -64.91472 c 0,-1.10048 0.89208,-1.99255 1.99256,-1.99255 h 130.9457 c 1.10048,0 1.99256,0.89207 1.99256,1.99255 v 64.91472 c 0,1.10048 -0.89208,1.99255 -1.99256,1.99255 z"
+       style="fill:#f6f3ee;fill-opacity:1;fill-rule:nonzero;stroke:#d9d3c7;stroke-width:0.69739;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
+    <text
+       id="text42"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,632.10667)"><tspan
+         id="tspan42"
+         style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">R:</tspan></text>
+    <text
+       id="text43"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,35.350667,632.10667)"><tspan
+         id="tspan43"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 2.6540465 0 0 0 0 0 0 0 2.6540465"
+         y="0">bulkRNA-seq,single-cell</tspan></text>
+    <text
+       id="text44"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,644.72667)"><tspan
+         id="tspan44"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 0 0 2.6540465 0 0 0 0 0 0 0 2.6540465 0 -0.1514321"
+         y="0">(OSCA),spatial,proteomics,</tspan></text>
+    <text
+       id="text45"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,657.34533)"><tspan
+         id="tspan45"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 0 0 0 0 0 0 2.6540465 0 0 0 0 0 0 0 0 0 0 2.6540465"
+         y="0">enrichment,annotation,Census</tspan></text>
+    <text
+       id="text46"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,672.23333)"><tspan
+         id="tspan46"
+         style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">Python:</tspan></text>
+    <text
+       id="text47"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,67.982667,672.23333)"><tspan
+         id="tspan47"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 0 0 0 0 0 2.6540465 0 0 2.6540465"
+         y="0">scvi-toolsandscANVI,</tspan></text>
+    <text
+       id="text48"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,684.852)"><tspan
+         id="tspan48"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 -0.15940221"
+         y="0">scVelo</tspan></text>
+    <text
+       id="text49"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,21.766667,699.74)"><tspan
+         id="tspan49"
+         style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 -0.15940221"
+         y="0">Interop:</tspan></text>
+    <text
+       id="text50"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,70.033333,699.74)"><tspan
+         id="tspan50"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 0 0 0 2.6540465 0 0 0 -0.31083429 2.6460764"
+         y="0">AnnData,H5AD,Zarr</tspan></text>
+    <path
+       id="path50"
+       d="M 227.51701,-25.72076 H 91.7606 c -1.65069,0 -2.98883,-1.33812 -2.98883,-2.98884 v -37.14035 c 0,-1.65071 1.33814,-2.98883 2.98883,-2.98883 h 135.75641 c 1.65071,0 2.98883,1.33812 2.98883,2.98883 v 37.14035 c 0,1.65072 -1.33812,2.98884 -2.98883,2.98884 z"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.89664;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
+    <text
+       id="text51"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,230.836,143.932)"><tspan
+         id="tspan51"
          style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">deslop</tspan></text>
     <text
-       id="text40"
+       id="text52"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,230.836,160.05733)"><tspan
-         id="tspan40"
+       transform="matrix(1.3333333,0,0,1.3333333,230.836,160.056)"><tspan
+         id="tspan52"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
-         dx="0 0 0 0 -0.15940221 0 2.9808211 0 2.9887912 0 0 0 0 0 0 0 2.9887912 0 -0.1514321"
-         y="0">RemoveAIpatternsfrom</tspan></text>
+         dx="0 0 0 0 0 2.9808211 0 0 0 0 0 2.9887912 0 0 2.9887912 0 0 0 0 0 0 0 2.9887912"
+         y="0">Auditclaimsandnumbers,then</tspan></text>
     <text
-       id="text41"
+       id="text53"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,230.836,174.66933)"><tspan
-         id="tspan41"
+       transform="matrix(1.3333333,0,0,1.3333333,230.836,174.668)"><tspan
+         id="tspan53"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
-         dx="0 0 0 0 0 0 0 0 0 0 0 2.9808211 0 0 2.9887912 0 0 0 0 0 0 2.9887912"
-         y="0">manuscriptsandpackagedocs</tspan></text>
+         dx="0 -0.15940221 0 0 -0.15940221 0 2.9808211 0 2.9887912"
+         y="0">removeAIpatterns</tspan></text>
     <path
-       id="path41"
+       id="path53"
        d="M 225.11168,-76.72247 H 94.16594 c -1.10046,0 -1.99255,-0.89209 -1.99255,-1.99256 v -83.71164 c 0,-1.10048 0.89209,-1.99255 1.99255,-1.99255 h 130.94574 c 1.10046,0 1.99255,0.89207 1.99255,1.99255 v 83.71164 c 0,1.10047 -0.89209,1.99256 -1.99255,1.99256 z"
        style="fill:#f6f3ee;fill-opacity:1;fill-rule:nonzero;stroke:#d9d3c7;stroke-width:0.69739;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
-       id="text42"
+       id="text54"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,234.61467,210.22267)"><tspan
-         id="tspan42"
+       transform="matrix(1.3333333,0,0,1.3333333,234.61467,210.22133)"><tspan
+         id="tspan54"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">vocabulary:</tspan></text>
     <text
-       id="text43"
+       id="text55"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,301.70267,210.22267)"><tspan
-         id="tspan43"
+       transform="matrix(1.3333333,0,0,1.3333333,301.70267,210.22133)"><tspan
+         id="tspan55"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 2.6540465 0 0 -0.1514321 0 2.6460764"
          y="0">fillerwordsand</tspan></text>
     <text
-       id="text44"
+       id="text56"
        xml:space="preserve"
        transform="matrix(1.3333333,0,0,1.3333333,234.61467,222.84133)"><tspan
-         id="tspan44"
+         id="tspan56"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 -0.15940221"
          y="0">phrases</tspan></text>
     <text
-       id="text45"
+       id="text57"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,234.61467,237.72933)"><tspan
-         id="tspan45"
+       transform="matrix(1.3333333,0,0,1.3333333,234.61467,237.728)"><tspan
+         id="tspan57"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 0 0 -0.15940221"
          y="0">structures:</tspan></text>
     <text
-       id="text46"
+       id="text58"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,297.88667,237.72933)"><tspan
-         id="tspan46"
+       transform="matrix(1.3333333,0,0,1.3333333,297.88667,237.728)"><tspan
+         id="tspan58"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 0 0 2.6540465"
          y="0">sentenceand</tspan></text>
     <text
-       id="text47"
+       id="text59"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,234.61467,250.348)"><tspan
-         id="tspan47"
+       transform="matrix(1.3333333,0,0,1.3333333,234.61467,250.34667)"><tspan
+         id="tspan59"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 -0.15940221 0 0 -0.15940221 0 0 2.6540465"
          y="0">paragraphpatterns</tspan></text>
     <text
-       id="text48"
+       id="text60"
        xml:space="preserve"
        transform="matrix(1.3333333,0,0,1.3333333,234.61467,265.23467)"><tspan
-         id="tspan48"
+         id="tspan60"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 -0.15940221"
          y="0">examples:</tspan></text>
     <text
-       id="text49"
+       id="text61"
        xml:space="preserve"
        transform="matrix(1.3333333,0,0,1.3333333,293.552,265.23467)"><tspan
-         id="tspan49"
+         id="tspan61"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 -0.15940221 0 0 0 0 0 0 2.6540465 0 -0.1514321"
          y="0">before/afterfrom</tspan></text>
     <text
-       id="text50"
+       id="text62"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,234.61467,277.85467)"><tspan
-         id="tspan50"
+       transform="matrix(1.3333333,0,0,1.3333333,234.61467,277.85333)"><tspan
+         id="tspan62"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 2.6540465 0 0 2.6540465"
          y="0">papersandvignettes</tspan></text>
     <text
-       id="text51"
+       id="text63"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,234.61467,292.74133)"><tspan
-         id="tspan51"
+       transform="matrix(1.3333333,0,0,1.3333333,234.61467,292.74)"><tspan
+         id="tspan63"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 -0.15940221"
          y="0">latex:</tspan></text>
     <text
-       id="text52"
+       id="text64"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,269.43867,292.74133)"><tspan
-         id="tspan52"
+       transform="matrix(1.3333333,0,0,1.3333333,269.43867,292.74)"><tspan
+         id="tspan64"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 2.6540465 0 2.6540465 0 0 0 0 2.6540465 0 0 0 0 2.6620166"
          y="0">whattoleavealonein</tspan></text>
     <text
-       id="text53"
+       id="text65"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,234.61467,305.36133)"><tspan
-         id="tspan53"
+       transform="matrix(1.3333333,0,0,1.3333333,234.61467,305.36)"><tspan
+         id="tspan65"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Latin Modern Mono';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">.tex</tspan></text>
     <path
-       id="path53"
+       id="path65"
        d="M 227.51701,-179.38963 H 91.7606 c -1.65069,0 -2.98883,-1.33812 -2.98883,-2.98883 v -35.30721 c 0,-1.65069 1.33814,-2.98883 2.98883,-2.98883 h 135.75641 c 1.65071,0 2.98883,1.33814 2.98883,2.98883 v 35.30721 c 0,1.65071 -1.33812,2.98883 -2.98883,2.98883 z"
        style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.89664;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
-       id="text54"
+       id="text66"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,230.836,348.82267)"><tspan
-         id="tspan54"
+       transform="matrix(1.3333333,0,0,1.3333333,230.836,348.82133)"><tspan
+         id="tspan66"
          style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 -0.17932761 -0.17932761 0 0 -0.17932761"
          y="0">peer-review</tspan></text>
     <text
-       id="text55"
+       id="text67"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,230.836,364.94667)"><tspan
-         id="tspan55"
+       transform="matrix(1.3333333,0,0,1.3333333,230.836,364.94533)"><tspan
+         id="tspan67"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 -0.15940221 0 0 -0.15940221 2.9808211 2.9887912 0 0 0 0 0 0 0 0 0 2.9887912 0 0 0 0 -0.1514321"
          y="0">Reviewamanuscriptbefore</tspan></text>
     <text
-       id="text56"
+       id="text68"
        xml:space="preserve"
        transform="matrix(1.3333333,0,0,1.3333333,230.836,379.55733)"><tspan
-         id="tspan56"
+         id="tspan68"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">submission</tspan></text>
     <path
-       id="path56"
-       d="M 225.11168,-228.5582 H 94.16594 c -1.10046,0 -1.99255,-0.89207 -1.99255,-1.99255 v -44.28464 c 0,-1.10048 0.89209,-1.99255 1.99255,-1.99255 h 130.94574 c 1.10046,0 1.99255,0.89207 1.99255,1.99255 v 44.28464 c 0,1.10048 -0.89209,1.99255 -1.99255,1.99255 z"
+       id="path68"
+       d="M 225.11168,-228.5582 H 94.16594 c -1.10046,0 -1.99255,-0.89207 -1.99255,-1.99255 v -64.91473 c 0,-1.10047 0.89209,-1.99256 1.99255,-1.99256 h 130.94574 c 1.10046,0 1.99255,0.89209 1.99255,1.99256 v 64.91473 c 0,1.10048 -0.89209,1.99255 -1.99255,1.99255 z"
        style="fill:#f6f3ee;fill-opacity:1;fill-rule:nonzero;stroke:#d9d3c7;stroke-width:0.69739;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
-       id="text57"
+       id="text69"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,234.61467,412.61467)"><tspan
-         id="tspan57"
+       transform="matrix(1.3333333,0,0,1.3333333,234.61467,412.61333)"><tspan
+         id="tspan69"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 0 0 2.6540465 0 0 0 0 0 0 -0.1514321 0 0 0 0 0 0 2.6460764"
+         y="0">Intake,claim–evidencematrix,</tspan></text>
+    <text
+       id="text70"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,234.61467,425.232)"><tspan
+         id="tspan70"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">checklist</tspan></text>
+    <text
+       id="text71"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,234.61467,440.12)"><tspan
+         id="tspan71"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 2.6540465 0 2.6540465 0 0 0 2.6540465 0 0 0 0 0 0 0 0 0 0 -1.2672474 2.6540465"
          y="0">PathA:OpenScholarPeer,local</tspan></text>
     <text
-       id="text58"
+       id="text72"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,234.61467,425.23333)"><tspan
-         id="tspan58"
+       transform="matrix(1.3333333,0,0,1.3333333,234.61467,452.73867)"><tspan
+         id="tspan72"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">parse</tspan></text>
     <text
-       id="text59"
+       id="text73"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,234.61467,440.12)"><tspan
-         id="tspan59"
+       transform="matrix(1.3333333,0,0,1.3333333,234.61467,467.62667)"><tspan
+         id="tspan73"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 2.6540465 0 2.6540465 0 0 -0.1514321 0 0 -0.15940221 0 0 2.6460764 0 0 0 0 -0.1514321 0 0 0 -0.15940221"
          y="0">PathB:Firecrawlliterature</tspan></text>
     <text
-       id="text60"
+       id="text74"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,234.61467,452.74)"><tspan
-         id="tspan60"
+       transform="matrix(1.3333333,0,0,1.3333333,234.61467,480.24533)"><tspan
+         id="tspan74"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 2.6540465 0 0 0 0 0 0 2.6540465 0 0 0 -0.1514321 0 0 2.6460764"
          y="0">checks(publicsourcesonly)</tspan></text>
     <path
-       id="path60"
+       id="path74"
        d="M 387.15582,-25.19771 H 251.39943 c -1.65071,0 -2.98883,-1.33813 -2.98883,-2.98883 v -36.48682 c 0,-1.65071 1.33812,-2.98883 2.98883,-2.98883 h 135.75639 c 1.65071,0 2.98883,1.33812 2.98883,2.98883 v 36.48682 c 0,1.6507 -1.33812,2.98883 -2.98883,2.98883 z"
        style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.89664;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
-       id="text61"
+       id="text75"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,443.684,143.236)"><tspan
-         id="tspan61"
+       transform="matrix(1.3333333,0,0,1.3333333,443.684,143.23467)"><tspan
+         id="tspan75"
          style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 0 0 -0.17932761 -0.17932761"
          y="0">quarto-revealjs</tspan></text>
     <text
-       id="text62"
+       id="text76"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,443.684,159.36)"><tspan
-         id="tspan62"
+       transform="matrix(1.3333333,0,0,1.3333333,443.684,159.35867)"><tspan
+         id="tspan76"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 -0.1514321 0 0 0 0 0 0 2.9808211 0 0 0 0 2.9887912 0 0 0 0 0 0 0 2.9808211"
          y="0">Reveal.jsdecks(primaryslide</tspan></text>
     <text
-       id="text63"
+       id="text77"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,443.684,173.972)"><tspan
-         id="tspan63"
+       transform="matrix(1.3333333,0,0,1.3333333,443.684,173.97067)"><tspan
+         id="tspan77"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">skill)</tspan></text>
     <path
-       id="path63"
-       d="M 384.7505,-75.54588 H 253.80476 c -1.10048,0 -1.99255,-0.89209 -1.99255,-1.99256 v -186.10965 c 0,-1.10046 0.89207,-1.99255 1.99255,-1.99255 H 384.7505 c 1.10047,0 1.99256,0.89209 1.99256,1.99255 v 186.10965 c 0,1.10047 -0.89209,1.99256 -1.99256,1.99256 z"
+       id="path77"
+       d="M 384.7505,-75.54588 H 253.80476 c -1.10048,0 -1.99255,-0.89209 -1.99255,-1.99256 v -206.73973 c 0,-1.10048 0.89207,-1.99255 1.99255,-1.99255 H 384.7505 c 1.10047,0 1.99256,0.89207 1.99256,1.99255 v 206.73973 c 0,1.10047 -0.89209,1.99256 -1.99256,1.99256 z"
        style="fill:#f6f3ee;fill-opacity:1;fill-rule:nonzero;stroke:#d9d3c7;stroke-width:0.69739;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
-       id="text64"
+       id="text78"
        xml:space="preserve"
        transform="matrix(1.3333333,0,0,1.3333333,447.464,208.6)"><tspan
-         id="tspan64"
+         id="tspan78"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 -0.15940221"
          y="0">core</tspan></text>
     <text
-       id="text65"
+       id="text79"
        xml:space="preserve"
        transform="matrix(1.3333333,0,0,1.3333333,473.93867,208.6)"><tspan
-         id="tspan65"
+         id="tspan79"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 3.985055 0 0 0 0 0 2.6540465 0 0 0 0 0 0 2.6540465"
          y="0">(6):setup,syntax,title</tspan></text>
     <text
-       id="text66"
+       id="text80"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,221.22)"><tspan
-         id="tspan66"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,221.21867)"><tspan
+         id="tspan80"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 2.6540465 0 0 0 0 0 -0.1514321 0 0 0 0 0 2.6460764 0 0 0 0 0 -1.2672474"
          y="0">slide,backgrounds,footer,</tspan></text>
     <text
-       id="text67"
+       id="text81"
        xml:space="preserve"
        transform="matrix(1.3333333,0,0,1.3333333,447.464,233.83867)"><tspan
-         id="tspan67"
+         id="tspan81"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 -0.15940221 0 0 0 0 0 -0.15940221"
          y="0">overflow</tspan></text>
     <text
-       id="text68"
+       id="text82"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,248.72667)"><tspan
-         id="tspan68"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,248.72533)"><tspan
+         id="tspan82"
+         style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">talks</tspan></text>
+    <text
+       id="text83"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,477.148,248.72533)"><tspan
+         id="tspan83"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 3.985055 0 0 0 0 0 0 0 -0.15940221 0 2.6540465 0 0 0 0 0 0 2.6540465 0 -0.1514321"
+         y="0">(1):structure,timing,text</tspan></text>
+    <text
+       id="text84"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,261.344)"><tspan
+         id="tspan84"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">density</tspan></text>
+    <text
+       id="text85"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,276.232)"><tspan
+         id="tspan85"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">theme</tspan></text>
     <text
-       id="text69"
+       id="text86"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,485.596,248.72667)"><tspan
-         id="tspan69"
+       transform="matrix(1.3333333,0,0,1.3333333,485.596,276.232)"><tspan
+         id="tspan86"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 3.985055 0 0 0 0 0 0 0 0 0 0 2.6540465"
          y="0">(8):quickstart,fonts,</tspan></text>
     <text
-       id="text70"
+       id="text87"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,261.34533)"><tspan
-         id="tspan70"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,288.85067)"><tspan
+         id="tspan87"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 0 0 2.6540465 0 0 0 0 0 2.6540465 0 0 0 0 2.6540465"
          y="0">colours,sizes,SCSS,variants</tspan></text>
     <text
-       id="text71"
+       id="text88"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,276.232)"><tspan
-         id="tspan71"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,303.73867)"><tspan
+         id="tspan88"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">layout</tspan></text>
     <text
-       id="text72"
+       id="text89"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,484.884,276.232)"><tspan
-         id="tspan72"
+       transform="matrix(1.3333333,0,0,1.3333333,484.884,303.73867)"><tspan
+         id="tspan89"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 3.985055 0 0 0 0 0 0 0 2.6540465"
          y="0">(7):columns,absolute,</tspan></text>
     <text
-       id="text73"
+       id="text90"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,288.852)"><tspan
-         id="tspan73"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,316.35733)"><tspan
+         id="tspan90"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 2.6540465 0 -0.1514321 0 0 2.6460764 0 0 0 0 0 0 2.6540465 0 0 -0.1514321"
          y="0">fittext,images,cards</tspan></text>
     <text
-       id="text74"
+       id="text91"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,303.73867)"><tspan
-         id="tspan74"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,331.244)"><tspan
+         id="tspan91"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">content</tspan></text>
     <text
-       id="text75"
+       id="text92"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,492.51467,303.73867)"><tspan
-         id="tspan75"
+       transform="matrix(1.3333333,0,0,1.3333333,492.51467,331.244)"><tspan
+         id="tspan92"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 3.985055 0 0 0 2.6540465"
          y="0">(6):codehighlighting,</tspan></text>
     <text
-       id="text76"
+       id="text93"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,316.35867)"><tspan
-         id="tspan76"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,343.864)"><tspan
+         id="tspan93"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 2.6540465 0 0 0 0 0 2.6540465 0 0 2.6540465 0 0 0 0 0 -0.1514321"
          y="0">plotsizingandbackground</tspan></text>
     <text
-       id="text77"
+       id="text94"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,331.24533)"><tspan
-         id="tspan77"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,358.75067)"><tspan
+         id="tspan94"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">animation</tspan></text>
     <text
-       id="text78"
+       id="text95"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,505.91467,331.24533)"><tspan
-         id="tspan78"
+       transform="matrix(1.3333333,0,0,1.3333333,505.91467,358.75067)"><tspan
+         id="tspan95"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 3.985055 0 -0.15940221"
          y="0">(4):fragments,</tspan></text>
     <text
-       id="text79"
+       id="text96"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,343.86533)"><tspan
-         id="tspan79"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,371.37067)"><tspan
+         id="tspan96"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 0 0 0 0 0 0 0 2.6540465 0 -0.1514321"
          y="0">auto-animate,transitions</tspan></text>
     <text
-       id="text80"
+       id="text97"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,358.752)"><tspan
-         id="tspan80"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,386.25733)"><tspan
+         id="tspan97"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 -0.15940221"
          y="0">present</tspan></text>
     <text
-       id="text81"
+       id="text98"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,491.78133,358.752)"><tspan
-         id="tspan81"
+       transform="matrix(1.3333333,0,0,1.3333333,491.78133,386.25733)"><tspan
+         id="tspan98"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 3.985055 0 0 0 0 0 0 2.6540465 0 0 -0.1514321 -0.31880441"
          y="0">(7):speakerview,</tspan></text>
     <text
-       id="text82"
+       id="text99"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,371.37067)"><tspan
-         id="tspan82"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,398.876)"><tspan
+         id="tspan99"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 0 0 0 -0.15940221 0 2.6540465 0 0 2.6540465 -0.1514321"
          y="0">chalkboard,PDFexport,</tspan></text>
     <text
-       id="text83"
+       id="text100"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,383.99067)"><tspan
-         id="tspan83"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,411.496)"><tspan
+         id="tspan100"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 0 0 -0.15940221"
          y="0">multiplex</tspan></text>
     <text
-       id="text84"
+       id="text101"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,398.87733)"><tspan
-         id="tspan84"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,426.38267)"><tspan
+         id="tspan101"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 -0.15940221"
          y="0">interactive</tspan></text>
     <text
-       id="text85"
+       id="text102"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,508.79467,398.87733)"><tspan
-         id="tspan85"
+       transform="matrix(1.3333333,0,0,1.3333333,508.79467,426.38267)"><tspan
+         id="tspan102"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 3.985055 0 0 0 2.6540465 0 0 2.6540465 0 0 0 0 2.6540465"
          y="0">(5):OJS,D3,Reactin</tspan></text>
     <text
-       id="text86"
+       id="text103"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,411.49733)"><tspan
-         id="tspan86"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,439.00267)"><tspan
+         id="tspan103"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">Quarto</tspan></text>
     <text
-       id="text87"
+       id="text104"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,426.384)"><tspan
-         id="tspan87"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,453.88933)"><tspan
+         id="tspan104"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 -0.15940221 0 0 0 0 0 0 0 0 0 2.6540465"
          y="0">extensions,misc</tspan></text>
     <text
-       id="text88"
+       id="text105"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,539.44533,426.384)"><tspan
-         id="tspan88"
+       transform="matrix(1.3333333,0,0,1.3333333,539.44533,453.88933)"><tspan
+         id="tspan105"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 3.985055"
          y="0">(5):editable,</tspan></text>
     <text
-       id="text89"
+       id="text106"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,439.00267)"><tspan
-         id="tspan89"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,466.50933)"><tspan
+         id="tspan106"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 2.6540465 0 0 0 0 -0.1514321 -0.31880441 2.6460764"
          y="0">codewindow,includes</tspan></text>
     <path
-       id="path89"
-       d="M 387.15582,-280.61105 H 251.39943 c -1.65071,0 -2.98883,-1.33812 -2.98883,-2.98883 v -26.18129 c 0,-1.65071 1.33812,-2.98883 2.98883,-2.98883 h 135.75639 c 1.65071,0 2.98883,1.33812 2.98883,2.98883 v 26.18129 c 0,1.65071 -1.33812,2.98883 -2.98883,2.98883 z"
+       id="path106"
+       d="M 387.15582,-301.24113 H 251.39943 c -1.65071,0 -2.98883,-1.33812 -2.98883,-2.98884 v -26.1813 c 0,-1.65071 1.33812,-2.98883 2.98883,-2.98883 h 135.75639 c 1.65071,0 2.98883,1.33812 2.98883,2.98883 v 26.1813 c 0,1.65072 -1.33812,2.98884 -2.98883,2.98884 z"
        style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.89664;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
-       id="text90"
+       id="text107"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,443.684,483.78267)"><tspan
-         id="tspan90"
+       transform="matrix(1.3333333,0,0,1.3333333,443.684,511.288)"><tspan
+         id="tspan107"
          style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">quarto-website</tspan></text>
     <text
-       id="text91"
+       id="text108"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,443.684,499.90667)"><tspan
-         id="tspan91"
+       transform="matrix(1.3333333,0,0,1.3333333,443.684,527.412)"><tspan
+         id="tspan108"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 -0.1514321 0 0 0 0 0 0 0 4.4712319 0 0 0 0 0 -1.2672474 2.9808211 0 0 0 0 0 0 2.9887912"
          y="0">Websites:navbar,layout,embeds</tspan></text>
     <path
-       id="path91"
-       d="M 384.7505,-320.65372 H 253.80476 c -1.10048,0 -1.99255,-0.89207 -1.99255,-1.99255 v -21.82143 c 0,-1.10048 0.89207,-1.99255 1.99255,-1.99255 H 384.7505 c 1.10047,0 1.99256,0.89207 1.99256,1.99255 v 21.82143 c 0,1.10048 -0.89209,1.99255 -1.99256,1.99255 z"
+       id="path108"
+       d="M 384.7505,-341.2838 H 253.80476 c -1.10048,0 -1.99255,-0.89209 -1.99255,-1.99255 v -21.82145 c 0,-1.10046 0.89207,-1.99255 1.99255,-1.99255 H 384.7505 c 1.10047,0 1.99256,0.89209 1.99256,1.99255 v 21.82145 c 0,1.10046 -0.89209,1.99255 -1.99256,1.99255 z"
        style="fill:#f6f3ee;fill-opacity:1;fill-rule:nonzero;stroke:#d9d3c7;stroke-width:0.69739;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
-       id="text92"
+       id="text109"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,535.40667)"><tspan
-         id="tspan92"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,562.912)"><tspan
+         id="tspan109"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 2.6540465 0 0 0 0 0 0 2.6540465 0 0 0 0 -0.1514321 0 0 0 0 0 2.6460764"
          y="0">weblayout,interactiveembed,</tspan></text>
     <text
-       id="text93"
+       id="text110"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,447.464,548.02533)"><tspan
-         id="tspan93"
+       transform="matrix(1.3333333,0,0,1.3333333,447.464,575.532)"><tspan
+         id="tspan110"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 2.6540465 0 0 0 0 0 2.6540465"
          y="0">GitHubcornerasset</tspan></text>
     <path
-       id="path93"
-       d="M 387.15582,-361.43066 H 251.39943 c -1.65071,0 -2.98883,-1.33812 -2.98883,-2.98884 v -35.3072 c 0,-1.6507 1.33812,-2.98883 2.98883,-2.98883 h 135.75639 c 1.65071,0 2.98883,1.33813 2.98883,2.98883 v 35.3072 c 0,1.65072 -1.33812,2.98884 -2.98883,2.98884 z"
+       id="path110"
+       d="M 387.15582,-382.06075 H 251.39943 c -1.65071,0 -2.98883,-1.33813 -2.98883,-2.98883 v -35.3072 c 0,-1.65071 1.33812,-2.98883 2.98883,-2.98883 h 135.75639 c 1.65071,0 2.98883,1.33812 2.98883,2.98883 v 35.3072 c 0,1.6507 -1.33812,2.98883 -2.98883,2.98883 z"
        style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.89664;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
-       id="text94"
+       id="text111"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,443.684,591.54)"><tspan
-         id="tspan94"
+       transform="matrix(1.3333333,0,0,1.3333333,443.684,619.04667)"><tspan
+         id="tspan111"
          style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">quarto-book</tspan></text>
     <text
-       id="text95"
+       id="text112"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,443.684,607.664)"><tspan
-         id="tspan95"
+       transform="matrix(1.3333333,0,0,1.3333333,443.684,635.16933)"><tspan
+         id="tspan112"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 4.4792018 0 0 0 0 0 0 2.9887912 0 -0.1514321 0 0 -1.2752177"
          y="0">Books:chapterorder,</tspan></text>
     <text
-       id="text96"
+       id="text113"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,443.684,622.276)"><tspan
-         id="tspan96"
+       transform="matrix(1.3333333,0,0,1.3333333,443.684,649.78133)"><tspan
+         id="tspan113"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 -0.1514321 0 0 0 0 -0.15940221 0 0 0 -0.15940221"
          y="0">cross-references</tspan></text>
     <path
-       id="path96"
+       id="path113"
        d="M 548.31763,-25.72076 H 412.56122 c -1.6507,0 -2.98883,-1.33812 -2.98883,-2.98884 v -37.04472 c 0,-1.65071 1.33813,-2.98883 2.98883,-2.98883 h 135.75641 c 1.65071,0 2.98883,1.33812 2.98883,2.98883 v 37.04472 c 0,1.65072 -1.33812,2.98884 -2.98883,2.98884 z"
        style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.89664;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
-       id="text97"
+       id="text114"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,658.564,143.93333)"><tspan
-         id="tspan97"
+       transform="matrix(1.3333333,0,0,1.3333333,658.564,143.932)"><tspan
+         id="tspan114"
          style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 -0.17932761"
          y="0">codegraph</tspan></text>
     <text
-       id="text98"
+       id="text115"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,658.564,160.05733)"><tspan
-         id="tspan98"
+       transform="matrix(1.3333333,0,0,1.3333333,658.564,160.056)"><tspan
+         id="tspan115"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 0 0 2.9887912 0 0 0 0 0 0 2.9808211 0 0 2.9887912 0 0 0 0 0 2.9887912 0 -0.1514321"
          y="0">Callers,calleesandimpactfrom</tspan></text>
     <text
-       id="text99"
+       id="text116"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,658.564,174.66933)"><tspan
-         id="tspan99"
+       transform="matrix(1.3333333,0,0,1.3333333,658.564,174.668)"><tspan
+         id="tspan116"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Latin Modern Mono';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">.codegraph/</tspan></text>
     <path
-       id="path99"
+       id="path116"
        d="M 548.31763,-83.8132 H 412.56122 c -1.6507,0 -2.98883,-1.33812 -2.98883,-2.98883 v -37.1852 c 0,-1.65069 1.33813,-2.98883 2.98883,-2.98883 h 135.75641 c 1.65071,0 2.98883,1.33814 2.98883,2.98883 v 37.1852 c 0,1.65071 -1.33812,2.98883 -2.98883,2.98883 z"
        style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.89664;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
-       id="text100"
+       id="text117"
        xml:space="preserve"
        transform="matrix(1.3333333,0,0,1.3333333,658.564,221.448)"><tspan
-         id="tspan100"
+         id="tspan117"
          style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 -0.17932761"
          y="0">graphify</tspan></text>
     <text
-       id="text101"
+       id="text118"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,658.564,237.572)"><tspan
-         id="tspan101"
+       transform="matrix(1.3333333,0,0,1.3333333,658.564,237.57067)"><tspan
+         id="tspan118"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 0 0 0 2.9887912 0 -0.15940221 0 0 2.9808211 0 2.9887912 0 0 -0.1514321"
          y="0">Milestonegraphofmixed</tspan></text>
     <text
-       id="text102"
+       id="text119"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,658.564,252.184)"><tspan
-         id="tspan102"
+       transform="matrix(1.3333333,0,0,1.3333333,658.564,252.18267)"><tspan
+         id="tspan119"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 -0.15940221"
          y="0">corpora</tspan></text>
     <path
-       id="path102"
+       id="path119"
        d="M 545.9123,-134.85976 H 414.96655 c -1.10046,0 -1.99255,-0.89207 -1.99255,-1.99255 v -76.08015 c 0,-1.10047 0.89209,-1.99256 1.99255,-1.99256 H 545.9123 c 1.10047,0 1.99255,0.89209 1.99255,1.99256 v 76.08015 c 0,1.10048 -0.89208,1.99255 -1.99255,1.99255 z"
        style="fill:#f6f3ee;fill-opacity:1;fill-rule:nonzero;stroke:#d9d3c7;stroke-width:0.69739;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
-       id="text103"
+       id="text120"
        xml:space="preserve"
        transform="matrix(1.3333333,0,0,1.3333333,662.344,287.684)"><tspan
-         id="tspan103"
+         id="tspan120"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">build:</tspan></text>
     <text
-       id="text104"
+       id="text121"
        xml:space="preserve"
        transform="matrix(1.3333333,0,0,1.3333333,697.604,287.684)"><tspan
-         id="tspan104"
+         id="tspan121"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 0 0 0 2.6540465"
          y="0">pipeline,update,</tspan></text>
     <text
-       id="text105"
+       id="text122"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,662.344,300.304)"><tspan
-         id="tspan105"
+       transform="matrix(1.3333333,0,0,1.3333333,662.344,300.30267)"><tspan
+         id="tspan122"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 -0.15940221 0 0 -0.15940221 0 0 0 0 0 2.6540465"
          y="0">extractionspec</tspan></text>
     <text
-       id="text106"
+       id="text123"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,662.344,315.19067)"><tspan
-         id="tspan106"
+       transform="matrix(1.3333333,0,0,1.3333333,662.344,315.18933)"><tspan
+         id="tspan123"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">use:</tspan></text>
     <text
-       id="text107"
+       id="text124"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,689.22933,315.19067)"><tspan
-         id="tspan107"
+       transform="matrix(1.3333333,0,0,1.3333333,689.22933,315.18933)"><tspan
+         id="tspan124"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 -0.31880441 2.6540465 -0.1514321"
          y="0">query,exports</tspan></text>
     <text
-       id="text108"
+       id="text125"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,662.344,330.07867)"><tspan
-         id="tspan108"
+       transform="matrix(1.3333333,0,0,1.3333333,662.344,330.07733)"><tspan
+         id="tspan125"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 -0.15940221"
          y="0">sources:</tspan></text>
     <text
-       id="text109"
+       id="text126"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,711.16267,330.07867)"><tspan
-         id="tspan109"
+       transform="matrix(1.3333333,0,0,1.3333333,711.16267,330.07733)"><tspan
+         id="tspan126"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 2.6540465 0 0 0 -0.1514321 0 0 2.6460764"
          y="0">addsource,GitHub</tspan></text>
     <text
-       id="text110"
+       id="text127"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,662.344,342.69733)"><tspan
-         id="tspan110"
+       transform="matrix(1.3333333,0,0,1.3333333,662.344,342.696)"><tspan
+         id="tspan127"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 -0.079701103 0 0 2.6540465 0 -0.1514321"
          y="0">merge,transcribe</tspan></text>
     <text
-       id="text111"
+       id="text128"
        xml:space="preserve"
        transform="matrix(1.3333333,0,0,1.3333333,662.344,357.584)"><tspan
-         id="tspan111"
+         id="tspan128"
          style="font-variant:normal;font-weight:700;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">hooks:</tspan></text>
     <text
-       id="text112"
+       id="text129"
        xml:space="preserve"
        transform="matrix(1.3333333,0,0,1.3333333,702.69333,357.584)"><tspan
-         id="tspan112"
+         id="tspan129"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 2.6540465 0 0 0 2.6540465"
          y="0">notused(milestones</tspan></text>
     <text
-       id="text113"
+       id="text130"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,662.344,370.204)"><tspan
-         id="tspan113"
+       transform="matrix(1.3333333,0,0,1.3333333,662.344,370.20267)"><tspan
+         id="tspan130"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">only)</tspan></text>
     <path
-       id="path113"
+       id="path130"
        d="M 548.31763,-229.89542 H 412.56122 c -1.6507,0 -2.98883,-1.33813 -2.98883,-2.98883 v -36.48681 c 0,-1.65071 1.33813,-2.98884 2.98883,-2.98884 h 135.75641 c 1.65071,0 2.98883,1.33813 2.98883,2.98884 v 36.48681 c 0,1.6507 -1.33812,2.98883 -2.98883,2.98883 z"
        style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.89664;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
-       id="text114"
+       id="text131"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,658.564,416.16267)"><tspan
-         id="tspan114"
+       transform="matrix(1.3333333,0,0,1.3333333,658.564,416.16133)"><tspan
+         id="tspan131"
          style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 0 -0.17932761 0 0 0 0 0 -0.17932761"
          y="0">instagram-carousel</tspan></text>
     <text
-       id="text115"
+       id="text132"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,658.564,432.28667)"><tspan
-         id="tspan115"
+       transform="matrix(1.3333333,0,0,1.3333333,658.564,432.28533)"><tspan
+         id="tspan132"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 0 0 -0.15940221 0 2.9887912 0 0 0 2.9808211 0 2.9887912 0 0 0 0 0 2.9887912"
          y="0">InstagramposttoQuartogallery</tspan></text>
     <text
-       id="text116"
+       id="text133"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,658.564,446.89867)"><tspan
-         id="tspan116"
+       transform="matrix(1.3333333,0,0,1.3333333,658.564,446.89733)"><tspan
+         id="tspan133"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">(manual)</tspan></text>
     <path
-       id="path116"
+       id="path133"
        d="M 545.9123,-280.2436 H 414.96655 c -1.10046,0 -1.99255,-0.89208 -1.99255,-1.99256 v -14.00661 c 0,-1.10048 0.89209,-1.99255 1.99255,-1.99255 H 545.9123 c 1.10047,0 1.99255,0.89207 1.99255,1.99255 v 14.00661 c 0,1.10048 -0.89208,1.99256 -1.99255,1.99256 z"
        style="fill:#f6f3ee;fill-opacity:1;fill-rule:nonzero;stroke:#d9d3c7;stroke-width:0.69739;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
-       id="text117"
+       id="text134"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,662.344,481.28267)"><tspan
-         id="tspan117"
+       transform="matrix(1.3333333,0,0,1.3333333,662.344,481.28133)"><tspan
+         id="tspan134"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">Script:</tspan></text>
     <text
-       id="text118"
+       id="text135"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,698.94267,481.28267)"><tspan
-         id="tspan118"
+       transform="matrix(1.3333333,0,0,1.3333333,698.94267,481.28133)"><tspan
+         id="tspan135"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Latin Modern Mono';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">fetch_carousel.py</tspan></text>
     <path
-       id="path118"
+       id="path135"
        d="M 0,-11.09904 V -25.27245"
        style="fill:none;stroke:#568275;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path119"
+       id="path136"
        d="M 159.63881,-11.09904 V -25.27245"
        style="fill:none;stroke:#568275;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path120"
+       id="path137"
        d="m 319.27763,-10.57599 v -14.1734"
        style="fill:none;stroke:#568275;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path121"
+       id="path138"
        d="M 480.43942,-11.09904 V -25.27245"
        style="fill:none;stroke:#568275;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path122"
+       id="path139"
        d="m 0,-69.2871 v -7.0867"
        style="fill:none;stroke:#d9d3c7;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path123"
+       id="path140"
        d="m 0,-283.27771 v -7.0867"
        style="fill:none;stroke:#d9d3c7;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path124"
+       id="path141"
+       d="m 0,-385.74544 v -7.08668"
+       style="fill:none;stroke:#d9d3c7;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
+    <path
+       id="path142"
        d="m 159.63881,-69.2871 v -7.0867"
        style="fill:none;stroke:#d9d3c7;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path125"
+       id="path143"
        d="m 159.63881,-221.12282 v -7.08668"
        style="fill:none;stroke:#d9d3c7;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path126"
+       id="path144"
        d="m 319.27763,-68.1105 v -7.0867"
        style="fill:none;stroke:#d9d3c7;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path127"
-       d="m 319.27763,-313.21834 v -7.08668"
+       id="path145"
+       d="m 319.27763,-333.84842 v -7.08668"
        style="fill:none;stroke:#d9d3c7;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path128"
+       id="path146"
        d="m 480.43942,-127.42438 v -7.08668"
        style="fill:none;stroke:#d9d3c7;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path129"
+       id="path147"
        d="m 480.43942,-272.80823 v -7.08668"
        style="fill:none;stroke:#d9d3c7;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path130"
+       id="path148"
        d="m -70.86703,-225.08966 v -36.18073 h -1.4446"
        style="fill:none;stroke:#568275;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path131"
+       id="path149"
+       d="m -70.86703,-327.51254 v -36.20314 h -1.4446"
+       style="fill:none;stroke:#568275;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
+    <path
+       id="path150"
        d="m 88.77176,-164.76791 v -35.26415 h -1.44458"
        style="fill:none;stroke:#568275;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path132"
-       d="m 248.41058,-265.98933 v -30.70119 H 246.966"
+       id="path151"
+       d="m 248.41058,-286.61942 v -30.7012 H 246.966"
        style="fill:none;stroke:#568275;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path133"
-       d="m 248.41058,-346.80894 v -35.26415 H 246.966"
+       id="path152"
+       d="m 248.41058,-367.43903 v -35.26416 H 246.966"
        style="fill:none;stroke:#568275;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path134"
+       id="path153"
        d="m 409.57237,-69.19148 v -36.20314 h -1.44458"
        style="fill:none;stroke:#568275;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <path
-       id="path135"
+       id="path154"
        d="m 409.57237,-215.2737 v -35.85396 h -1.44458"
        style="fill:none;stroke:#568275;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.994667)" />
+       transform="matrix(1.3333333,0,0,-1.3333333,104.916,92.993333)" />
     <text
-       id="text135"
+       id="text154"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,14.522667,658.42667)"><tspan
-         id="tspan135"
+       transform="matrix(1.3333333,0,0,1.3333333,14.522667,737.44533)"><tspan
+         id="tspan154"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#606b66;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 0 0 2.757658 0 0 0 0 2.0722287"
          y="0">Blue:skill(</tspan></text>
     <text
-       id="text136"
+       id="text155"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,68.205333,658.42667)"><tspan
-         id="tspan136"
+       transform="matrix(1.3333333,0,0,1.3333333,68.205333,737.44533)"><tspan
+         id="tspan155"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Latin Modern Mono';writing-mode:lr-tb;fill:#606b66;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">SKILL.md</tspan></text>
     <text
-       id="text137"
+       id="text156"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,113.348,658.42667)"><tspan
-         id="tspan137"
+       transform="matrix(1.3333333,0,0,1.3333333,113.348,737.44533)"><tspan
+         id="tspan156"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#606b66;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 2.757658 0 0 0 0 0 2.7656281"
          y="0">).Beige:its</tspan></text>
     <text
-       id="text138"
+       id="text157"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,172.204,658.42667)"><tspan
-         id="tspan138"
+       transform="matrix(1.3333333,0,0,1.3333333,172.204,737.44533)"><tspan
+         id="tspan157"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Latin Modern Mono';writing-mode:lr-tb;fill:#606b66;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">references/</tspan></text>
     <text
-       id="text139"
+       id="text158"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,237.03733,658.42667)"><tspan
-         id="tspan139"
+       transform="matrix(1.3333333,0,0,1.3333333,237.03733,737.44533)"><tspan
+         id="tspan158"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#606b66;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 0 0 2.0722287 0 0 0 0 0 0 0 2.0722287 -0.15940221 0 0 2.0722287 0 2.0722287 0 0 0 0 0 0 2.757658 0 0 0 0 -0.1514321 0 0 2.0642586"
          y="0">andscripts,readondemand.Deployedto</tspan></text>
     <text
-       id="text140"
+       id="text159"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,449.496,658.42667)"><tspan
-         id="tspan140"
+       transform="matrix(1.3333333,0,0,1.3333333,449.496,737.44533)"><tspan
+         id="tspan159"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Latin Modern Mono';writing-mode:lr-tb;fill:#606b66;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">~/.claude/skills</tspan></text>
     <text
-       id="text141"
+       id="text160"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,542.544,658.42667)"><tspan
-         id="tspan141"
+       transform="matrix(1.3333333,0,0,1.3333333,542.544,737.44533)"><tspan
+         id="tspan160"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#606b66;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">and</tspan></text>
     <text
-       id="text142"
+       id="text161"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,564.372,658.42667)"><tspan
-         id="tspan142"
+       transform="matrix(1.3333333,0,0,1.3333333,564.372,737.44533)"><tspan
+         id="tspan161"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Latin Modern Mono';writing-mode:lr-tb;fill:#606b66;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">~/.cursor/skills</tspan></text>
     <text
-       id="text143"
+       id="text162"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,657.42,658.42667)"><tspan
-         id="tspan143"
+       transform="matrix(1.3333333,0,0,1.3333333,657.42,737.44533)"><tspan
+         id="tspan162"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#606b66;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          dx="0 -0.15940221"
          y="0">by</tspan></text>
     <text
-       id="text144"
+       id="text163"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,671.92533,658.42667)"><tspan
-         id="tspan144"
+       transform="matrix(1.3333333,0,0,1.3333333,671.92533,737.44533)"><tspan
+         id="tspan163"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Latin Modern Mono';writing-mode:lr-tb;fill:#606b66;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">agent-sync</tspan></text>
     <text
-       id="text145"
+       id="text164"
        xml:space="preserve"
-       transform="matrix(1.3333333,0,0,1.3333333,728.35467,658.42667)"><tspan
-         id="tspan145"
+       transform="matrix(1.3333333,0,0,1.3333333,728.35467,737.44533)"><tspan
+         id="tspan164"
          style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Noto Sans';writing-mode:lr-tb;fill:#606b66;fill-opacity:1;fill-rule:nonzero;stroke:none"
          x="0"
          y="0">.</tspan></text>

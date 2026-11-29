@@ -23,3 +23,4 @@ graphify-out/
 # Bibliography curation (uv project)
 scripts/curate_bibliography/.venv/
 scripts/curate_bibliography/bib-enrichment.json
+scripts/curate_bibliography/zotero-add-report.json

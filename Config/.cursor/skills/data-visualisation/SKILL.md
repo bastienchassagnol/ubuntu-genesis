@@ -26,5 +26,7 @@ checklist. Read only the file you need.
 | Differential expression, maths notation (`latex2exp`) | `references/differential-expression.md` |
 | Enrichment (ORA, GSEA) | `references/enrichment-plots.md` |
 
+Diagrams and schematics (TikZ, Mermaid), infographics, figure sources: the
+`scientific-figures` and `quarto-presentations` rules.
 Interactive slides (OJS, D3, React in reveal.js): **quarto-revealjs** skill.
 Before publishing: **roast-my-chart**.

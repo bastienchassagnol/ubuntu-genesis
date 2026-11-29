@@ -39,7 +39,7 @@
 % ---- Always loaded ------------------------------------------------------
 \node[rule=orange] (scope) {\R{r-python-project}{Scope, data layout, laptop vs cluster settings}};
 \node[rule=orange, right=of scope] (write) {\R{scientific-writing}{Structure, voice, integrity; calls the \textit{deslop} skill}};
-\node[rule=orange, right=of write] (figsrc) {\R{figure-sources}{Reuse a licensed figure, draw it, or generate it}};
+\node[rule=orange, right=of write] (figsrc) {\R{scientific-figures}{Figure sources, schematics, infographics, design principles}};
 \node[rule=orange, below=of scope] (code) {\R{code-intelligence}{CodeGraph for code, Graphify for documents}};
 \node[rule=orange, right=of code] (budget) {\R{token-budget}{Model routing, answer caches, stable prompt}};
 \begin{scope}[on background layer]
@@ -60,7 +60,7 @@
 \node[trig] at (code-g.north east) {\texttt{.R} \texttt{.py} \texttt{DESCRIPTION}};
 
 % ---- Analysis and figures -----------------------------------------------
-\node[rule, right=10mm of rdev] (stats) {\R{statistical-modelling}{Estimand, resampling unit, bootstrap, permutation, review}};
+\node[rule, right=10mm of rdev] (stats) {\R{statistical-modelling}{Estimand, resampling, power, multiplicity, review}};
 \node[rule, below=of stats] (dataviz) {\R{data-visualisation}{House theme, SVG first, caveats checklist; \textit{data-visualisation} and \textit{roast-my-chart} skills}};
 \node[rule, below=of dataviz] (pgm) {\R{graphical-models}{bayesnet plate notation for probabilistic models}};
 \begin{scope}[on background layer]
@@ -74,9 +74,10 @@
 \node[rule, below=of quarto] (bib) {\R{documentation-bibliography}{Zotero keys, curation scripts, software citations}};
 \node[rule, below=of bib] (latex) {\R{latex-scientific}{LuaLaTeX, maths, floats, TikZ figures SVG first, audit}};
 \node[rule, below=of latex] (sym) {\R{symbolic-verification}{SymPy and Lean before ``verified''}};
-\node[rule, below=of sym] (extract) {\R{document-extraction}{PDF and Office files: doc-search, anydoc, figures}};
+\node[rule, below=of sym] (extract) {\R{document-extraction}{Literature search, systematic reviews, Zotero items, PDF and Office extraction}};
+\node[rule, below=of extract] (poster) {\R{latex-posters}{tikzposter under LuaLaTeX, print checks}};
 \begin{scope}[on background layer]
-  \node[group, fit=(quarto)(bib)(latex)(sym)(extract)] (doc-g) {};
+  \node[group, fit=(quarto)(bib)(latex)(sym)(extract)(poster)] (doc-g) {};
 \end{scope}
 \node[gtitle] at (doc-g.north west) {Documents};
 \node[trig] at (doc-g.north east) {\texttt{.qmd} \texttt{.bib} \texttt{.tex} \texttt{.pdf}};

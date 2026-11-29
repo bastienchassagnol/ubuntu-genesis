@@ -65,6 +65,7 @@ Read these first for most tasks.
 | Topic | Reference |
 |---|---|
 | New deck, YAML scaffold, build | `references/core-setup.md` |
+| Scientific talk: structure, timing, text density, figures | `references/scientific-talks.md` |
 | Slide syntax, lists, callouts, tabsets | `references/core-syntax.md` |
 | The 10-minute theme (fonts + colors + sizes) | `references/theme-quickstart.md` |
 | Columns and side-by-side layout | `references/layout-columns.md` |
