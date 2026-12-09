@@ -27,11 +27,19 @@ Keep the files in `fonts/` at the project root and ship that directory with
 the project. An install into the operating system is optional. Compiling
 `systemfonts`, `textshaping`, `ragg`, and `svglite` is assumed.
 
+Label order, when `fonts/` does not already hold a single family: **TeX Gyre
+Heros**, then **Arial**, then **Helvetica**. Heros is the Helvetica-metric
+face used for journal figures; Arial and Helvetica are the names Nature and
+Bioinformatics print, and Arial is present on Windows when TeX Gyre is not
+registered with the system. On Windows, copy `texgyreheros-regular.otf` and
+`texgyreheros-bold.otf` from TeX Live into `fonts/` if the family is missing.
+Linux fontconfig usually already lists TeX Gyre Heros.
+
 ```text
 my-r-project/
 ├── fonts/
-│   ├── Inter-Regular.otf
-│   └── Inter-Bold.otf
+│   ├── texgyreheros-regular.otf
+│   └── texgyreheros-bold.otf
 └── R/
 ```
 
@@ -57,7 +65,9 @@ slide_family <- function(preferred = NULL) {
   local <- fonts[Reduce(`|`, lapply(roots, function(root) startsWith(path_n, root))), ]
   families <- unique(local$family)
 
-  if (is.null(preferred)) {
+  if (!is.null(preferred)) {
+    if (preferred %in% fonts$family) return(preferred)
+  } else {
     if (length(families) == 1) return(families)
     if (length(families) > 1) {
       message(
@@ -66,14 +76,19 @@ slide_family <- function(preferred = NULL) {
       )
       return(families[1])
     }
-    if ("Noto Sans" %in% fonts$family) return("Noto Sans")
-  } else if (preferred %in% fonts$family) {
-    return(preferred)
+    journal <- c("TeX Gyre Heros", "Arial", "Helvetica")
+    hit_name <- journal[journal %in% fonts$family][1]
+    if (!is.na(hit_name)) {
+      if (hit_name != "TeX Gyre Heros") {
+        message("TeX Gyre Heros was not found. Using '", hit_name, "'.")
+      }
+      return(hit_name)
+    }
   }
 
   hit <- systemfonts::match_fonts("sans")
   fallback <- unique(fonts$family[fonts$path == hit$path[[1]]])[1]
-  requested <- if (is.null(preferred)) "project fonts/" else preferred
+  requested <- if (is.null(preferred)) "TeX Gyre Heros" else preferred
   message("Font '", requested, "' was not found. Using '", fallback, "'.")
   fallback
 }
