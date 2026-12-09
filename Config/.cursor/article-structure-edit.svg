@@ -1,0 +1,989 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="835.81335"
+   height="755.3493"
+   viewBox="0 0 835.81335 755.3493"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="g1">
+    <path
+       id="path1"
+       d="m 116.02867,32.92784 h -232.05734 c -3.30141,0 -5.97766,-2.67624 -5.97766,-5.97766 v -421.55397 c 0,-3.30142 2.67625,-5.97766 5.97766,-5.97766 h 232.05734 c 3.30141,0 5.97766,2.67624 5.97766,5.97766 V 26.95018 c 0,3.30142 -2.67625,5.97766 -5.97766,5.97766 z"
+       style="fill:#f6f3ee;fill-opacity:1;fill-rule:nonzero;stroke:#d9d3c7;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <path
+       id="path2"
+       d="m 108.69762,22.60797 h -217.39524 c -1.65071,0 -2.98883,-1.33813 -2.98883,-2.98883 v -39.23828 c 0,-1.6507 1.33812,-2.98883 2.98883,-2.98883 h 217.39524 c 1.65071,0 2.98883,1.33813 2.98883,2.98883 v 39.23828 c 0,1.6507 -1.33812,2.98883 -2.98883,2.98883 z"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <text
+       id="text2"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,60.676)"><tspan
+         id="tspan2"
+         style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 0.044831902"
+         y="0">Abstract</tspan></text>
+    <text
+       id="text3"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,77.178667)"><tspan
+         id="tspan3"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 -0.039850552"
+         y="0">problem</tspan></text>
+    <path
+       id="path3"
+       d="m 5.0616797,-0.98360937 0.2460937,0.19921875 C 5.8585547,-1.4289219 6.5030859,-2.0500156 7.3116797,-2.4367344 v -0.09375 C 6.5030859,-2.8937656 5.8585547,-3.5265781 5.3077734,-4.1711094 l -0.2460937,0.2226563 c 0.1289062,0.2226562 0.4335937,0.4921875 0.6328125,0.7148437 0.09375,0.1054688 0.1523437,0.2109375 0.1523437,0.28125 0,0.082031 -0.058594,0.1640625 -0.1875,0.1640625 H 0.66714844 v 0.6328125 H 5.6476172 c 0.140625,0 0.1992187,0.082031 0.1992187,0.1640625 0,0.058594 -0.046875,0.1523438 -0.1289062,0.2460938 -0.1757813,0.2226562 -0.5273438,0.515625 -0.65625,0.76171873 z m 0,0"
+       style="fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       aria-label="→"
+       transform="matrix(1.3333333,0,0,1.3333333,320.38,77.178667)" />
+    <text
+       id="text4"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,335.03333,77.178667)"><tspan
+         id="tspan4"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">appr</tspan></text>
+    <text
+       id="text5"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,356.24445,77.178667)"><tspan
+         id="tspan5"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">oach</tspan></text>
+    <path
+       id="path5"
+       d="m 5.0636484,-0.98360937 0.2460938,0.19921875 C 5.8605234,-1.4289219 6.5050547,-2.0500156 7.3136484,-2.4367344 v -0.09375 C 6.5050547,-2.8937656 5.8605234,-3.5265781 5.3097422,-4.1711094 l -0.2460938,0.2226563 c 0.1289063,0.2226562 0.4335938,0.4921875 0.6328125,0.7148437 0.09375,0.1054688 0.1523438,0.2109375 0.1523438,0.28125 0,0.082031 -0.058594,0.1640625 -0.1875,0.1640625 H 0.66911719 v 0.6328125 H 5.6495859 c 0.140625,0 0.1992188,0.082031 0.1992188,0.1640625 0,0.058594 -0.046875,0.1523438 -0.1289063,0.2460938 -0.1757812,0.2226562 -0.5273437,0.515625 -0.65625,0.76171873 z m 0,0"
+       style="fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       aria-label="→"
+       transform="matrix(1.3333333,0,0,1.3333333,383.268,77.178667)" />
+    <text
+       id="text6"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,397.92133,77.178667)"><tspan
+         id="tspan6"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">principal</tspan></text>
+    <text
+       id="text7"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,441.47001,77.178667)"><tspan
+         id="tspan7"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 -0.079701103"
+         y="0">result</tspan></text>
+    <path
+       id="path7"
+       d="m 5.0635234,-0.98360937 0.2460938,0.19921875 C 5.8603984,-1.4289219 6.5049297,-2.0500156 7.3135234,-2.4367344 v -0.09375 C 6.5049297,-2.8937656 5.8603984,-3.5265781 5.3096172,-4.1711094 l -0.2460938,0.2226563 c 0.1289063,0.2226562 0.4335938,0.4921875 0.6328125,0.7148437 0.09375,0.1054688 0.1523438,0.2109375 0.1523438,0.28125 0,0.082031 -0.058594,0.1640625 -0.1875,0.1640625 H 0.66899219 v 0.6328125 H 5.6494609 c 0.140625,0 0.1992188,0.082031 0.1992188,0.1640625 0,0.058594 -0.046875,0.1523438 -0.1289063,0.2460938 -0.1757812,0.2226562 -0.5273437,0.515625 -0.65625,0.76171873 z m 0,0"
+       style="fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       aria-label="→"
+       transform="matrix(1.3333333,0,0,1.3333333,471.33067,77.178667)" />
+    <text
+       id="text8"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,485.98533,77.178667)"><tspan
+         id="tspan8"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">int</tspan></text>
+    <text
+       id="text9"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,497.04785,77.178667)"><tspan
+         id="tspan9"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0.079701103 0 -0.079701103 -0.079701103"
+         y="0">erpretation;</tspan></text>
+    <text
+       id="text10"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,91.790667)"><tspan
+         id="tspan10"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 2.9808211 0 0 -0.031880438 0 0 -0.039850552 0 0 2.9808211 0 0 0 0 0 2.9887912 -0.031880438 0 2.9808211 -0.1514321 0 0 0 2.9808211 0 -0.071730994 0 2.9808211"
+         y="0">oneparagraphunlessthevenuesetsheadings</tspan></text>
+    <path
+       id="path10"
+       d="m 108.69762,-37.57837 h -217.39524 c -1.65071,0 -2.98883,-1.33812 -2.98883,-2.98883 v -50.34077 c 0,-1.65072 1.33812,-2.98883 2.98883,-2.98883 h 217.39524 c 1.65071,0 2.98883,1.33811 2.98883,2.98883 v 50.34077 c 0,1.65071 -1.33812,2.98883 -2.98883,2.98883 z"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <text
+       id="text11"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,141.11467)"><tspan
+         id="tspan11"
+         style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">Introduction</tspan></text>
+    <text
+       id="text12"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,157.61733)"><tspan
+         id="tspan12"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 -0.11955165 -0.19925275"
+         y="0">context</tspan></text>
+    <path
+       id="path12"
+       d="m 5.0616094,-0.98448437 0.2460937,0.19921875 C 5.8584844,-1.4297969 6.5030156,-2.0508906 7.3116094,-2.4376094 v -0.09375 C 6.5030156,-2.8946406 5.8584844,-3.5274531 5.3077031,-4.1719844 l -0.2460937,0.2226563 c 0.1289062,0.2226562 0.4335937,0.4921875 0.6328125,0.7148437 0.09375,0.1054688 0.1523437,0.2109375 0.1523437,0.28125 0,0.082031 -0.058594,0.1640625 -0.1875,0.1640625 H 0.66707813 v 0.6328125 H 5.6475469 c 0.140625,0 0.1992187,0.082031 0.1992187,0.1640625 0,0.058594 -0.046875,0.1523438 -0.1289062,0.2460938 -0.1757813,0.2226562 -0.5273438,0.515625 -0.65625,0.76171873 z m 0,0"
+       style="fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       aria-label="→"
+       transform="matrix(1.3333333,0,0,1.3333333,315.884,157.61733)" />
+    <text
+       id="text13"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,330.53867,157.61733)"><tspan
+         id="tspan13"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">g</tspan></text>
+    <text
+       id="text14"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,336.39404,157.61733)"><tspan
+         id="tspan14"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">ap</tspan></text>
+    <path
+       id="path14"
+       d="m 5.0629844,-0.98448437 0.2460937,0.19921875 C 5.8598594,-1.4297969 6.5043906,-2.0508906 7.3129844,-2.4376094 v -0.09375 C 6.5043906,-2.8946406 5.8598594,-3.5274531 5.3090781,-4.1719844 l -0.2460937,0.2226563 c 0.1289062,0.2226562 0.4335937,0.4921875 0.6328125,0.7148437 0.09375,0.1054688 0.1523437,0.2109375 0.1523437,0.28125 0,0.082031 -0.058594,0.1640625 -0.1875,0.1640625 H 0.66845313 v 0.6328125 H 5.6489219 c 0.140625,0 0.1992187,0.082031 0.1992187,0.1640625 0,0.058594 -0.046875,0.1523438 -0.1289062,0.2460938 -0.1757813,0.2226562 -0.5273438,0.515625 -0.65625,0.76171873 z m 0,0"
+       style="fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       aria-label="→"
+       transform="matrix(1.3333333,0,0,1.3333333,352.19467,157.61733)" />
+    <text
+       id="text15"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,366.84933,157.61733)"><tspan
+         id="tspan15"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">aim</tspan></text>
+    <path
+       id="path15"
+       d="m 5.0623438,-0.98448437 0.2460937,0.19921875 C 5.8592188,-1.4297969 6.50375,-2.0508906 7.3123438,-2.4376094 v -0.09375 C 6.50375,-2.8946406 5.8592188,-3.5274531 5.3084375,-4.1719844 l -0.2460937,0.2226563 c 0.1289062,0.2226562 0.4335937,0.4921875 0.6328125,0.7148437 0.09375,0.1054688 0.1523437,0.2109375 0.1523437,0.28125 0,0.082031 -0.058594,0.1640625 -0.1875,0.1640625 H 0.6678125 v 0.6328125 h 4.9804688 c 0.140625,0 0.1992187,0.082031 0.1992187,0.1640625 0,0.058594 -0.046875,0.1523438 -0.1289062,0.2460938 -0.1757813,0.2226562 -0.5273438,0.515625 -0.65625,0.76171873 z m 0,0"
+       style="fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       aria-label="→"
+       transform="matrix(1.3333333,0,0,1.3333333,387.95333,157.61733)" />
+    <text
+       id="text16"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,402.608,157.61733)"><tspan
+         id="tspan16"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">appr</tspan></text>
+    <text
+       id="text17"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,423.81912,157.61733)"><tspan
+         id="tspan17"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 4.4792018 -0.071730994 0 0 0 -0.11955165 0 2.9808211 -0.071730994 0 0.031880438 2.9887912 0 0 -0.1514321"
+         y="0">oach.Relatedworklives</tspan></text>
+    <text
+       id="text18"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,172.22933)"><tspan
+         id="tspan18"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 -0.079701103 0 4.4792018 0 0 -0.11158154 2.9808211 0 0 2.9887912 0 0 0 0 0 0 2.9887912 -0.031880438 0 0 0 0 0 0 2.9808211 0 0 0.039850552 0 0 -0.071730994 2.9808211 -0.031880438 0 0 0 2.9808211 0 0 0 0 0 0 2.9887912"
+         y="0">here:citeandconnectstudies,comparetheirlimits,end</tspan></text>
+    <text
+       id="text19"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,186.84)"><tspan
+         id="tspan19"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 2.9808211 -0.031880438 0 2.9808211 -0.031880438"
+         y="0">onthegap</tspan></text>
+    <path
+       id="path19"
+       d="m 108.69762,-108.86722 h -217.39524 c -1.65071,0 -2.98883,-1.33812 -2.98883,-2.98883 v -39.23828 c 0,-1.6507 1.33812,-2.98883 2.98883,-2.98883 h 217.39524 c 1.65071,0 2.98883,1.33813 2.98883,2.98883 v 39.23828 c 0,1.65071 -1.33812,2.98883 -2.98883,2.98883 z"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <text
+       id="text20"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,235.97467)"><tspan
+         id="tspan20"
+         style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 -0.044831902"
+         y="0">Methods</tspan></text>
+    <text
+       id="text21"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,252.476)"><tspan
+         id="tspan21"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">data</tspan></text>
+    <path
+       id="path21"
+       d="m 5.0614219,-0.98395312 0.2460937,0.19921875 C 5.8582969,-1.4292656 6.5028281,-2.0503594 7.3114219,-2.4370781 v -0.09375 C 6.5028281,-2.8941094 5.8582969,-3.5269219 5.3075156,-4.1714531 l -0.2460937,0.2226562 c 0.1289062,0.2226563 0.4335937,0.4921875 0.6328125,0.7148438 0.09375,0.1054687 0.1523437,0.2109375 0.1523437,0.28125 0,0.082031 -0.058594,0.1640625 -0.1875,0.1640625 H 0.66689063 v 0.6328125 H 5.6473594 c 0.140625,0 0.1992187,0.082031 0.1992187,0.1640625 0,0.058594 -0.046875,0.1523437 -0.1289062,0.2460937 -0.1757813,0.2226563 -0.5273438,0.515625 -0.65625,0.76171878 z m 0,0"
+       style="fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       aria-label="→"
+       transform="matrix(1.3333333,0,0,1.3333333,302.728,252.476)" />
+    <text
+       id="text22"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,317.38267,252.476)"><tspan
+         id="tspan22"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">design</tspan></text>
+    <path
+       id="path22"
+       d="M 5.0614063,-0.98395312 5.3075,-0.78473437 C 5.8582813,-1.4292656 6.5028125,-2.0503594 7.3114063,-2.4370781 v -0.09375 C 6.5028125,-2.8941094 5.8582813,-3.5269219 5.3075,-4.1714531 l -0.2460937,0.2226562 c 0.1289062,0.2226563 0.4335937,0.4921875 0.6328125,0.7148438 0.09375,0.1054687 0.1523437,0.2109375 0.1523437,0.28125 0,0.082031 -0.058594,0.1640625 -0.1875,0.1640625 H 0.666875 v 0.6328125 h 4.9804688 c 0.140625,0 0.1992187,0.082031 0.1992187,0.1640625 0,0.058594 -0.046875,0.1523437 -0.1289062,0.2460937 -0.1757813,0.2226563 -0.5273438,0.515625 -0.65625,0.76171878 z m 0,0"
+       style="fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       aria-label="→"
+       transform="matrix(1.3333333,0,0,1.3333333,352.67333,252.476)" />
+    <text
+       id="text23"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,367.328,252.476)"><tspan
+         id="tspan23"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">pr</tspan></text>
+    <text
+       id="text24"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,376.7221,252.476)"><tspan
+         id="tspan24"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 0 -0.079701103"
+         y="0">ocedure</tspan></text>
+    <path
+       id="path24"
+       d="m 5.0635703,-0.98395312 0.2460938,0.19921875 C 5.8604453,-1.4292656 6.5049766,-2.0503594 7.3135703,-2.4370781 v -0.09375 C 6.5049766,-2.8941094 5.8604453,-3.5269219 5.3096641,-4.1714531 l -0.2460938,0.2226562 c 0.1289063,0.2226563 0.4335938,0.4921875 0.6328125,0.7148438 0.09375,0.1054687 0.1523438,0.2109375 0.1523438,0.28125 0,0.082031 -0.058594,0.1640625 -0.1875,0.1640625 H 0.66903906 v 0.6328125 H 5.6495078 c 0.140625,0 0.1992188,0.082031 0.1992188,0.1640625 0,0.058594 -0.046875,0.1523437 -0.1289063,0.2460937 -0.1757812,0.2226563 -0.5273437,0.515625 -0.65625,0.76171878 z m 0,0"
+       style="fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       aria-label="→"
+       transform="matrix(1.3333333,0,0,1.3333333,418.99467,252.476)" />
+    <text
+       id="text25"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,433.648,252.476)"><tspan
+         id="tspan25"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">t</tspan></text>
+    <text
+       id="text26"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,436.49599,252.476)"><tspan
+         id="tspan26"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">ools</tspan></text>
+    <path
+       id="path26"
+       d="m 5.0610625,-0.98395312 0.2460938,0.19921875 C 5.8579375,-1.4292656 6.5024688,-2.0503594 7.3110625,-2.4370781 v -0.09375 C 6.5024688,-2.8941094 5.8579375,-3.5269219 5.3071563,-4.1714531 l -0.2460938,0.2226562 c 0.1289063,0.2226563 0.4335938,0.4921875 0.6328125,0.7148438 0.09375,0.1054687 0.1523438,0.2109375 0.1523438,0.28125 0,0.082031 -0.058594,0.1640625 -0.1875,0.1640625 H 0.66653125 v 0.6328125 H 5.647 c 0.140625,0 0.1992188,0.082031 0.1992188,0.1640625 0,0.058594 -0.046875,0.1523437 -0.1289063,0.2460937 -0.1757812,0.2226563 -0.5273437,0.515625 -0.65625,0.76171878 z m 0,0"
+       style="fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       aria-label="→"
+       transform="matrix(1.3333333,0,0,1.3333333,459.97067,252.476)" />
+    <text
+       id="text27"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,474.624,252.476)"><tspan
+         id="tspan27"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">es</tspan></text>
+    <text
+       id="text28"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,485.80341,252.476)"><tspan
+         id="tspan28"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 0 2.9808211"
+         y="0">timandand</tspan></text>
+    <text
+       id="text29"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,267.088)"><tspan
+         id="tspan29"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 -0.11955165 -0.15940221 0 0 0 0 0 0 0 0 2.9808211 0 -0.071730994 0 0 0 0 0 2.9808211 0 0 0 0 0 2.9887912 -0.071730994 2.9808211 -0.071730994"
+         y="0">evaluation;detailedenoughtorepeat</tspan></text>
+    <path
+       id="path29"
+       d="m 108.69762,-169.05356 h -217.39524 c -1.65071,0 -2.98883,-1.33814 -2.98883,-2.98883 v -39.23828 c 0,-1.65071 1.33812,-2.98883 2.98883,-2.98883 h 217.39524 c 1.65071,0 2.98883,1.33812 2.98883,2.98883 v 39.23828 c 0,1.65069 -1.33812,2.98883 -2.98883,2.98883 z"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <text
+       id="text30"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,316.22267)"><tspan
+         id="tspan30"
+         style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">Results</tspan></text>
+    <text
+       id="text31"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,332.724)"><tspan
+         id="tspan31"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 0 0 0 2.9808211 0 0 -0.031880438 2.9808211 0 0 0 0 0.2391033 0 0 0 0 0 2.9887912 0 0 2.9887912 0 0 0 0 0 -0.19128264 2.9808211 0 -0.11158154 0 0 0 2.9808211 0 0 0 2.9887912 0 0 0 -0.031880438 -0.079701103"
+         y="0">findingswithuncertaintyanddisplayitems;eachanalysis</tspan></text>
+    <text
+       id="text32"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,347.336)"><tspan
+         id="tspan32"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 0 2.9808211 -0.071730994 2.9808211 0 0 2.9887912 0 -0.071730994 -0.039850552 0 0 0 2.9808211"
+         y="0">pointstoitsMethodssubsection</tspan></text>
+    <path
+       id="path32"
+       d="m 108.69762,-229.23991 h -217.39524 c -1.65071,0 -2.98883,-1.33812 -2.98883,-2.98883 v -37.76378 c 0,-1.65071 1.33812,-2.98883 2.98883,-2.98883 h 217.39524 c 1.65071,0 2.98883,1.33812 2.98883,2.98883 v 37.76378 c 0,1.65071 -1.33812,2.98883 -2.98883,2.98883 z"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <text
+       id="text33"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,396.66133)"><tspan
+         id="tspan33"
+         style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">Discussion</tspan></text>
+    <text
+       id="text34"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,413.16267)"><tspan
+         id="tspan34"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 -0.11955165 0 0.079701103 0 -0.079701103 -0.079701103"
+         y="0">interpret</tspan></text>
+    <path
+       id="path34"
+       d="m 5.0627891,-0.98332812 0.2460937,0.19921875 C 5.8596641,-1.4286406 6.5041953,-2.0497344 7.3127891,-2.4364531 v -0.09375 C 6.5041953,-2.8934844 5.8596641,-3.5262969 5.3088828,-4.1708281 l -0.2460937,0.2226562 c 0.1289062,0.2226563 0.4335937,0.4921875 0.6328125,0.7148438 0.09375,0.1054687 0.1523437,0.2109375 0.1523437,0.28125 0,0.082031 -0.058594,0.1640625 -0.1875,0.1640625 H 0.66825781 v 0.6328125 H 5.6487266 c 0.140625,0 0.1992187,0.082031 0.1992187,0.1640625 0,0.058594 -0.046875,0.1523437 -0.1289062,0.2460937 -0.1757813,0.2226563 -0.5273438,0.515625 -0.65625,0.76171878 z m 0,0"
+       style="fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       aria-label="→"
+       transform="matrix(1.3333333,0,0,1.3333333,320.76133,413.16267)" />
+    <text
+       id="text35"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,335.416,413.16267)"><tspan
+         id="tspan35"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">prior</tspan></text>
+    <text
+       id="text36"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,360.64405,413.16267)"><tspan
+         id="tspan36"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 -0.071730994 0 0.031880438"
+         y="0">work</tspan></text>
+    <path
+       id="path36"
+       d="m 5.0631484,-0.98332812 0.2460938,0.19921875 C 5.8600234,-1.4286406 6.5045547,-2.0497344 7.3131484,-2.4364531 v -0.09375 C 6.5045547,-2.8934844 5.8600234,-3.5262969 5.3092422,-4.1708281 l -0.2460938,0.2226562 c 0.1289063,0.2226563 0.4335938,0.4921875 0.6328125,0.7148438 0.09375,0.1054687 0.1523438,0.2109375 0.1523438,0.28125 0,0.082031 -0.058594,0.1640625 -0.1875,0.1640625 H 0.66861719 v 0.6328125 H 5.6490859 c 0.140625,0 0.1992188,0.082031 0.1992188,0.1640625 0,0.058594 -0.046875,0.1523437 -0.1289063,0.2460937 -0.1757812,0.2226563 -0.5273437,0.515625 -0.65625,0.76171878 z m 0,0"
+       style="fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       aria-label="→"
+       transform="matrix(1.3333333,0,0,1.3333333,387.01867,413.16267)" />
+    <text
+       id="text37"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,401.67333,413.16267)"><tspan
+         id="tspan37"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">limitations</tspan></text>
+    <path
+       id="path37"
+       d="m 5.0633984,-0.98332812 0.2460938,0.19921875 C 5.8602734,-1.4286406 6.5048047,-2.0497344 7.3133984,-2.4364531 v -0.09375 C 6.5048047,-2.8934844 5.8602734,-3.5262969 5.3094922,-4.1708281 l -0.2460938,0.2226562 c 0.1289063,0.2226563 0.4335938,0.4921875 0.6328125,0.7148438 0.09375,0.1054687 0.1523438,0.2109375 0.1523438,0.28125 0,0.082031 -0.058594,0.1640625 -0.1875,0.1640625 H 0.66886719 v 0.6328125 H 5.6493359 c 0.140625,0 0.1992188,0.082031 0.1992188,0.1640625 0,0.058594 -0.046875,0.1523437 -0.1289063,0.2460937 -0.1757812,0.2226563 -0.5273437,0.515625 -0.65625,0.76171878 z m 0,0"
+       style="fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       aria-label="→"
+       transform="matrix(1.3333333,0,0,1.3333333,452.89333,413.16267)" />
+    <text
+       id="text38"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,467.548,413.16267)"><tspan
+         id="tspan38"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">im</tspan></text>
+    <text
+       id="text39"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,478.81242,413.16267)"><tspan
+         id="tspan39"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 0 0 0 0 0 2.9808211"
+         y="0">plicationsand</tspan></text>
+    <text
+       id="text40"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,427.77467)"><tspan
+         id="tspan40"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 -0.19925275 0 2.9808211 -0.11158154 0 -0.039850552"
+         y="0">nexttests</tspan></text>
+    <path
+       id="path40"
+       d="m 108.69762,-287.95177 h -217.39524 c -1.65071,0 -2.98883,-1.33812 -2.98883,-2.98883 v -37.76378 c 0,-1.65071 1.33812,-2.98882 2.98883,-2.98882 h 217.39524 c 1.65071,0 2.98883,1.33811 2.98883,2.98882 v 37.76378 c 0,1.65071 -1.33812,2.98883 -2.98883,2.98883 z"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#1d4e89;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <text
+       id="text41"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,474.94267)"><tspan
+         id="tspan41"
+         style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">Conclusion</tspan></text>
+    <text
+       id="text42"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,491.444)"><tspan
+         id="tspan42"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 -0.039850552 2.9808211 0 0 0 -0.071730994 2.9808211 -0.031880438 0 2.9808211 -0.1514321 0 0 0 2.9808211 0 0 2.9887912 0 0 0 2.9887912 -0.071730994 0 -0.039850552 0 0 -0.11955165 2.9808211 -0.031880438 0 2.9808211"
+         y="0">onlywherethevenuehasone;restatethecontribution,</tspan></text>
+    <text
+       id="text43"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,506.056)"><tspan
+         id="tspan43"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 2.9808211 0 -0.071730994 2.9808211 -0.071730994"
+         y="0">nonewresults</tspan></text>
+    <path
+       id="path43"
+       d="m 108.69762,-346.6636 h -217.39524 c -1.65071,0 -2.98883,-1.33814 -2.98883,-2.98884 v -37.62031 c 0,-1.65071 1.33812,-2.98883 2.98883,-2.98883 h 217.39524 c 1.65071,0 2.98883,1.33812 2.98883,2.98883 v 37.62031 c 0,1.6507 -1.33812,2.98884 -2.98883,2.98884 z"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#0e4d3a;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <text
+       id="text44"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,553.032)"><tspan
+         id="tspan44"
+         style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0.044831902 2.9858046 0 0 0 -0.035865519"
+         y="0">Backmatter</tspan></text>
+    <text
+       id="text45"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,569.53333)"><tspan
+         id="tspan45"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 2.9808211 0 0 2.9887912 0 0 0 2.9887912 -0.1514321 -0.15940221 0 0 0 0 0 0 0 0 0 -0.5579077 2.9808211 0 0 0 0 0 0.039850552 2.9887912 0 0 2.9887912 0 -0.031880438 0 0 2.9808211 0 0 0 0 0 0.039850552"
+         y="0">dataandcodeavailability,fundersandgrantnumbers,</tspan></text>
+    <text
+       id="text46"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,278.064,584.14533)"><tspan
+         id="tspan46"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 -0.039850552 0 0 2.9808211"
+         y="0">authorcontributions</tspan></text>
+    <path
+       id="path46"
+       d="M 0,-23.00647 V -33.6811"
+       style="fill:none;stroke:#99a09c;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <path
+       id="path47"
+       d="M 4.5344,0 1.2869,1.23083 2.36983,0 1.2869,-1.23083 Z"
+       style="fill:#99a09c;fill-opacity:1;fill-rule:nonzero;stroke:#99a09c;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(0,1.3333333,1.3333333,0,417.90667,115.04735)" />
+    <path
+       id="path48"
+       d="m 0,-94.2953 v -10.67464"
+       style="fill:none;stroke:#99a09c;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <path
+       id="path49"
+       d="M 4.5344,0 1.2869,1.23083 2.36983,0 1.2869,-1.23083 Z"
+       style="fill:#99a09c;fill-opacity:1;fill-rule:nonzero;stroke:#99a09c;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(0,1.3333333,1.3333333,0,417.90667,210.09915)" />
+    <path
+       id="path50"
+       d="M 0,-154.48166 V -165.1563"
+       style="fill:none;stroke:#99a09c;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <path
+       id="path51"
+       d="M 4.5344,0 1.2869,1.23083 2.36983,0 1.2869,-1.23083 Z"
+       style="fill:#99a09c;fill-opacity:1;fill-rule:nonzero;stroke:#99a09c;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(0,1.3333333,1.3333333,0,417.90667,290.3476)" />
+    <path
+       id="path52"
+       d="m 0,-214.66801 v -10.67463"
+       style="fill:none;stroke:#99a09c;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <path
+       id="path53"
+       d="M 4.5344,0 1.2869,1.23083 2.36983,0 1.2869,-1.23083 Z"
+       style="fill:#99a09c;fill-opacity:1;fill-rule:nonzero;stroke:#99a09c;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(0,1.3333333,1.3333333,0,417.90667,370.59608)" />
+    <path
+       id="path54"
+       d="m 0,-273.37987 v -10.67462"
+       style="fill:none;stroke:#99a09c;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <path
+       id="path55"
+       d="M 4.5344,0 1.2869,1.23083 2.36983,0 1.2869,-1.23083 Z"
+       style="fill:#99a09c;fill-opacity:1;fill-rule:nonzero;stroke:#99a09c;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(0,1.3333333,1.3333333,0,417.90667,448.87855)" />
+    <path
+       id="path56"
+       d="m 0,-332.0917 v -10.67464"
+       style="fill:none;stroke:#99a09c;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <path
+       id="path57"
+       d="M 4.5344,0 1.2869,1.23083 2.36983,0 1.2869,-1.23083 Z"
+       style="fill:#99a09c;fill-opacity:1;fill-rule:nonzero;stroke:#99a09c;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(0,1.3333333,1.3333333,0,417.90667,527.16101)" />
+    <text
+       id="text57"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,258.74667,21.645333)"><tspan
+         id="tspan57"
+         style="font-variant:normal;font-weight:700;font-size:9.96264px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#0e4d3a;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 -0.1494396 0 0.249066 2.769614 0 0.1992528"
+         y="0">Everyarticle</tspan></text>
+    <path
+       id="path58"
+       d="m -154.29312,32.92784 h -146.78684 c -3.30142,0 -5.97766,-2.67624 -5.97766,-5.97766 v -129.3399 c 0,-3.30141 2.67624,-5.97767 5.97766,-5.97767 h 146.78684 c 3.30141,0 5.97766,2.67626 5.97766,5.97767 v 129.3399 c 0,3.30142 -2.67625,5.97766 -5.97766,5.97766 z"
+       style="fill:#f6f3ee;fill-opacity:1;fill-rule:nonzero;stroke:#d9d3c7;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <text
+       id="text58"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,19.84,49.184)"><tspan
+         id="tspan58"
+         style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0.13449571 0 0 0 0.044831902 2.6540484 0 -0.035865519"
+         y="0">NatureMethods</tspan></text>
+    <text
+       id="text59"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,19.84,62.937333)"><tspan
+         id="tspan59"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0.15940221 0 0 0 0 0 2.6540465 0 0 0 0 2.6540465"
+         y="0">Article,BriefCommunication</tspan></text>
+    <text
+       id="text60"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,19.84,81.226667)"><tspan
+         id="tspan60"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 3.985055 0.039850552 0 -0.039850552 0 -0.039850552 0 0 -0.2391033 3.985055 0 0 2.6540465 0 0 -0.031880438 0 0 -0.039850552 0 0 0 2.6460764"
+         y="0">1Abstract:oneparagraph,no</tspan></text>
+    <text
+       id="text61"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,19.84,93.845333)"><tspan
+         id="tspan61"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 -0.079701103 0 -0.11955165 0 -0.079701103"
+         y="0">references</tspan></text>
+    <text
+       id="text62"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,19.84,109.48933)"><tspan
+         id="tspan62"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 3.985055 0 0 0 -0.039850552 0 0 0 0 0 0 0 0 2.6540465 0 2.6540465"
+         y="0">2Introduction,noheading</tspan></text>
+    <text
+       id="text63"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,19.84,125.132)"><tspan
+         id="tspan63"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 3.985055 -0.079701103 0 0 0 0 0 0 2.6540465 0 0 -0.031880438 2.6460764"
+         y="0">3Results,withsubheadings</tspan></text>
+    <text
+       id="text64"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,19.84,140.77467)"><tspan
+         id="tspan64"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 3.985055"
+         y="0">4Discussion</tspan></text>
+    <text
+       id="text65"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,19.84,156.41733)"><tspan
+         id="tspan65"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 3.985055 0 -0.079701103 -0.039850552 0 0 0 0 2.6540465 0 0 -0.031880438"
+         y="0">5Methods,last</tspan></text>
+    <text
+       id="text66"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,19.84,172.06)"><tspan
+         id="tspan66"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 3.985055 0 0 0 2.6540465 0 0 2.6540465 0 0 0 2.6540465 -0.1514321 -0.15940221"
+         y="0">6DataandCodeavailability</tspan></text>
+    <text
+       id="text67"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,19.84,187.704)"><tspan
+         id="tspan67"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 3.985055 -0.079701103 0 0 0 0.2391033 0 0 0 2.6540465 0 0 0 0 0 0.19925275"
+         y="0">7ReportingSummary</tspan></text>
+    <text
+       id="text68"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,19.84,205.992)"><tspan
+         id="tspan68"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 2.6540465 0 0 0 0 0 0 0 0 0 2.6540465"
+         y="0">NoConclusionsection.</tspan></text>
+    <path
+       id="path68"
+       d="M 301.07996,32.92784 H 154.29312 c -3.30141,0 -5.97766,-2.67624 -5.97766,-5.97766 v -159.18784 c 0,-3.3014 2.67625,-5.97766 5.97766,-5.97766 h 146.78684 c 3.30142,0 5.97766,2.67626 5.97766,5.97766 V 26.95018 c 0,3.30142 -2.67624,5.97766 -5.97766,5.97766 z"
+       style="fill:#f6f3ee;fill-opacity:1;fill-rule:nonzero;stroke:#d9d3c7;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <text
+       id="text69"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,626.996,49.376)"><tspan
+         id="tspan69"
+         style="font-variant:normal;font-weight:700;font-size:8.96638px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 0 -0.089663804"
+         y="0">Bioinformatics</tspan></text>
+    <text
+       id="text70"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,626.996,63.129333)"><tspan
+         id="tspan70"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 0 0 0 2.6540465 -0.31083429 0 0 0 -0.59775823 2.6460764 0 0 0 0 0 0 0 0 0 0 2.6540465 -0.071730994 -0.11955165 -0.15940221"
+         y="0">OriginalPaper,ApplicationNote</tspan></text>
+    <text
+       id="text71"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,626.996,81.417333)"><tspan
+         id="tspan71"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0.039850552 0 -0.039850552 0 -0.039850552 0 0 2.6540465 0 0 -0.031880438 2.6460764"
+         y="0">Abstractwithheadings:</tspan></text>
+    <text
+       id="text72"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,626.996,94.037333)"><tspan
+         id="tspan72"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 -0.079701103 0 0 -0.15940221 0 0 0 0 0 2.6540465 -0.071730994 0 0 0 0 0 0 2.6460764 -0.23113319 -0.15940221"
+         y="0">Motivation,Results,Availability</tspan></text>
+    <text
+       id="text73"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,626.996,106.656)"><tspan
+         id="tspan73"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 2.6540465 0 0.039850552 0 0 0 0 0 0 0 0 0 0 0 0 2.6540465"
+         y="0">andimplementation,Contact,</tspan></text>
+    <text
+       id="text74"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,626.996,119.276)"><tspan
+         id="tspan74"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 0 0 0 0 0 0 0 0.19925275 2.6540465 0 0 -0.071730994"
+         y="0">Supplementaryinformation</tspan></text>
+    <text
+       id="text75"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,626.996,137.564)"><tspan
+         id="tspan75"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 3.985055 0 0 0 -0.039850552"
+         y="0">1Introduction</tspan></text>
+    <text
+       id="text76"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,626.996,153.20667)"><tspan
+         id="tspan76"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 3.985055 0 -0.079701103 -0.039850552 0 0 0 2.6540465 0 0 2.6540465 0 -0.071730994 -0.039850552 -0.11955165 0 2.6460764 0 0 2.6620166 0 -0.071730994 -0.039850552"
+         y="0">2Methods(orSystemandmethods)</tspan></text>
+    <text
+       id="text77"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,626.996,168.85067)"><tspan
+         id="tspan77"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 3.985055 -0.079701103"
+         y="0">3Results</tspan></text>
+    <text
+       id="text78"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,626.996,184.49333)"><tspan
+         id="tspan78"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 3.985055"
+         y="0">4Discussion</tspan></text>
+    <text
+       id="text79"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,626.996,200.136)"><tspan
+         id="tspan79"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 3.985055 0 0 0 0 0 0 0 0 0 0 2.6540465 0 -0.031880438"
+         y="0">5Conclusion,optional</tspan></text>
+    <text
+       id="text80"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,626.996,218.42533)"><tspan
+         id="tspan80"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 2.6540465 -0.1514321 -0.15940221 0 0 0 0 0 0 0 0 0 2.6460764 -0.031880438 0 0 -0.11955165 0 0 0 0 -0.2391033 2.6460764"
+         y="0">Dataavailabilitystatement;an</tspan></text>
+    <text
+       id="text81"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,626.996,231.044)"><tspan
+         id="tspan81"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 0 0 0 0 0 0 2.6540465 0 -0.071730994 -0.11955165 2.6460764 -0.031880438 0 0 -0.11955165 0 2.6460764 0 0 0.19925275 0 -0.11158154 0 -0.079701103"
+         y="0">ApplicationNotestatessoftware</tspan></text>
+    <text
+       id="text82"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,626.996,243.664)"><tspan
+         id="tspan82"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 -0.15940221 -0.15940221 0 0 0 0 0 0 0 0 0 -0.5579077"
+         y="0">availability.</tspan></text>
+    <path
+       id="path82"
+       d="m -63.99608,-432.55995 h -240.07271 c -1.65071,0 -2.98883,-1.33814 -2.98883,-2.98883 v -43.71393 c 0,-1.65071 1.33812,-2.98883 2.98883,-2.98883 h 240.07271 c 1.65071,0 2.98883,1.33812 2.98883,2.98883 v 43.71393 c 0,1.65069 -1.33812,2.98883 -2.98883,2.98883 z"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#c45c26;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <text
+       id="text83"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,17.572,666.78267)"><tspan
+         id="tspan83"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 2.6540465 0 0 0 2.6540465 0 0 2.6540465 0 0 0 -0.11158154 0 0 0 0 2.6540465 0 0 -0.031880438 2.6460764 0 0 0 0 2.6540465 0 2.6620166 -0.071730994 0 0 0 0 2.6460764 0 0 0 0 -0.031880438 2.6460764 -0.1514321"
+         y="0">Oneideapersentence;mostunder30words,lengthvaried</tspan></text>
+    <text
+       id="text84"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,17.572,679.40133)"><tspan
+         id="tspan84"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 -0.079701103 2.6540465 -0.031880438 0 0 0 3.9770849 0 0 0 0 0 0.039850552 0 2.6540465 0 -0.071730994"
+         y="0">belowthat.Numbers,not</tspan></text>
+    <text
+       id="text85"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,142.564,679.40133)"><tspan
+         id="tspan85"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 0 2.6540465 0 0 -0.23113319 -0.63760883 2.6460764 0 0.11955165 -0.1514321"
+         y="0">some,many,often</tspan></text>
+    <text
+       id="text86"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,229.93333,679.40133)"><tspan
+         id="tspan86"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">.</tspan></text>
+    <text
+       id="text87"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,238.20133,679.40133)"><tspan
+         id="tspan87"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">This</tspan></text>
+    <text
+       id="text88"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,261.81733,679.40133)"><tspan
+         id="tspan88"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 -0.15940221 0 2.6540465 2.6540465"
+         y="0">takesanoun.</tspan></text>
+    <text
+       id="text89"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,17.572,692.02133)"><tspan
+         id="tspan89"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 2.6540465 -0.11158154 0 0 2.6460764 0 0 2.6540465 0 0 0 0 0 -0.031880438 0 2.6540465 0 0 0 2.6540465 0 2.6540465 -0.031880438 0 2.6540465 0 0 0 0 0 0 0 0 0 0 3.985055 -0.071730994 0 0 0 -0.15940221 2.6460764 -0.11158154"
+         y="0">Onetermperconcept,alsointhesupplement.Activevoice</tspan></text>
+    <text
+       id="text90"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,17.572,704.64)"><tspan
+         id="tspan90"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 0 -0.079701103 2.6540465 0 0 0 0 -0.54993761 3.9770849 0 0 0 0 0 0 0 2.6540465 0 0 -0.031880438 0 -0.15940221 0 0 0 3.9770849 0 2.6540465 0 2.6620166 0 0 0 0 0 2.6540465"
+         y="0">whereclear.Minimiseacronyms.NoAIfiller(</tspan></text>
+    <text
+       id="text91"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,237.276,704.64)"><tspan
+         id="tspan91"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">deslop</tspan></text>
+    <text
+       id="text92"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,272.12533,704.64)"><tspan
+         id="tspan92"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">skill).</tspan></text>
+    <path
+       id="path92"
+       d="M 304.06879,-432.55995 H 63.99608 c -1.65071,0 -2.98883,-1.33814 -2.98883,-2.98883 v -34.12976 c 0,-1.6507 1.33812,-2.98883 2.98883,-2.98883 h 240.07271 c 1.65071,0 2.98883,1.33813 2.98883,2.98883 v 34.12976 c 0,1.65069 -1.33812,2.98883 -2.98883,2.98883 z"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#c45c26;stroke-width:0.79701;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       transform="matrix(1.3333333,0,0,-1.3333333,417.90667,73.033333)" />
+    <text
+       id="text93"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,508.31867,666.62267)"><tspan
+         id="tspan93"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 -0.15940221 0 0.19925275 2.6540465 0 0 0 0 -0.071730994 0 2.6460764 0 0 0 0 0 0 0 0 0 0 0 0.19925275 2.6540465 0 0 0 0 -0.071730994 2.6540465 0 0 2.6540465 0 0 0 0 2.6540465 0 0 -0.11158154 0 0 2.6540465 0 2.6540465 0 0 0 0 -0.54993761"
+         y="0">Everyfigure,supplementaryfigureandtablecited,inorder.</tspan></text>
+    <text
+       id="text94"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,508.31867,679.24267)"><tspan
+         id="tspan94"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 -0.079701103 0 0 0 0 0 2.6540465 0 0 0 0 2.6540465 -0.071730994 2.6460764 0 -0.071730994 -0.039850552 0 0 0 2.6540465 0 0 0 0 0 0 0 0 0 0 0 3.985055 0 0.15940221 0 0 0 0 0 0 0 0 0 0 2.6540465 0 0 0 0 0 0.039850552 2.6540465"
+         y="0">ResultspointtoMethodssubsections.Affiliations,fundersand</tspan></text>
+    <text
+       id="text95"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,508.31867,691.86133)"><tspan
+         id="tspan95"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#1c2b24;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 -0.039850552 0 0 2.6540465 0 0 0 0 0 0.039850552 2.6540465 0 -0.071730994 0 0 0 0 0 3.9770849 0 0 2.6540465 0 0 0 0 0 0 2.6620166 -0.1514321 0 0 0 0 0 0 3.9770849 0 0 0 0 0 0 0 0 0 0.039850552 -0.1514321"
+         y="0">grantnumberspresent.OneEnglishvariant.Spell-checked.</tspan></text>
+    <text
+       id="text96"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,12.014667,642.288)"><tspan
+         id="tspan96"
+         style="font-variant:normal;font-weight:700;font-size:9.96264px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#0e4d3a;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 -0.1494396 0 0.249066 2.769614 0 0 0 -0.0498132"
+         y="0">Everysentence</tspan></text>
+    <text
+       id="text97"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,502.76267,645.07733)"><tspan
+         id="tspan97"
+         style="font-variant:normal;font-weight:700;font-size:9.96264px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#0e4d3a;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 -0.0996264 0 0.0498132 2.769614"
+         y="0">Beforesubmission</tspan></text>
+    <text
+       id="text98"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,12.662667,740.52933)"><tspan
+         id="tspan98"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#606b66;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         dx="0 0 0 -0.039850552 -0.079701103 -0.039850552 0 3.985055 -0.079701103 0 0 0 0 0 2.6540465 0 0 0 0 -0.54993761 3.9770849 -0.23113319 0 0 0 2.6460764 0 0 0 0 0 -0.19128264 -0.11955165 0 0 -0.11955165 0 2.6460764 0 0 2.6620166 -0.071730994 0 -0.11955165 0 -0.079701103 0 0 0 2.6460764 0 0 0 0 0 0 3.985055 0 0 0 -0.071730994 0 0 2.6460764 0 0 -0.031880438 0 0 2.6540465 0 0 -0.031880438 0 0 0 0 0 0 0 0 0 3.9770849 0 0 0 -0.031880438"
+         y="0">Arrows:readingorder.Word,display-itemandreferencelimits:currentauthorinstructions.Source:</tspan></text>
+    <text
+       id="text99"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,491.93333,740.52933)"><tspan
+         id="tspan99"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'Latin Modern Mono';writing-mode:lr-tb;fill:#606b66;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">rules/scientific-writing.mdc</tspan></text>
+    <text
+       id="text100"
+       xml:space="preserve"
+       transform="matrix(1.3333333,0,0,1.3333333,649.93333,740.52933)"><tspan
+         id="tspan100"
+         style="font-variant:normal;font-weight:normal;font-size:7.97011px;font-family:'TeX Gyre Heros';writing-mode:lr-tb;fill:#606b66;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">.</tspan></text>
+  </g>
+</svg>

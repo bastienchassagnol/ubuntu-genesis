@@ -1,0 +1,118 @@
+% Structure of a research article, from rules/scientific-writing.mdc.
+% Keep in step with that rule. Build: latex-scientific rule,
+% "TikZ figures: SVG first, PDF last". Arrows mean reading order only.
+\documentclass[border=6pt]{standalone}
+\usepackage{amsmath}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmathfont{STIX Two Math}
+\IfFontExistsTF{TeX Gyre Heros}{%
+  \setmainfont{TeX Gyre Heros}[Ligatures=CommonOff]%
+}{%
+  \setmainfont{Arial}[Ligatures=CommonOff]%
+}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,fit,calc,backgrounds,arrows.meta}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+\definecolor{ink}{HTML}{1C2B24}
+\definecolor{green}{HTML}{0E4D3A}
+\definecolor{blue}{HTML}{1D4E89}
+\definecolor{orange}{HTML}{C45C26}
+\definecolor{paper}{HTML}{F6F3EE}
+\definecolor{grid}{HTML}{D9D3C7}
+
+\tikzset{
+  every node/.style={text=ink},
+  sec/.style={draw=#1, line width=0.8pt, rounded corners=3pt, fill=white,
+    text width=74mm, inner sep=2.4mm, align=left, font=\small},
+  sec/.default=blue,
+  venue/.style={draw=grid, line width=0.8pt, rounded corners=6pt, fill=paper,
+    text width=50mm, inner sep=3mm, align=left, font=\footnotesize},
+  check/.style={draw=orange, line width=0.8pt, rounded corners=3pt,
+    fill=white, text width=#1, inner sep=2.4mm, align=left, font=\footnotesize},
+  group/.style={draw=grid, line width=0.8pt, rounded corners=6pt,
+    fill=paper, inner sep=3.5mm},
+  gtitle/.style={font=\bfseries, text=green, anchor=south west, inner sep=1mm},
+  flow/.style={-{Stealth[length=2mm]}, line width=0.8pt, draw=ink!45},
+}
+% \Sec{section}{moves}: section box text
+\newcommand{\Sec}[2]{\textbf{#1}\\[0.5mm]{\footnotesize #2}}
+\newcommand{\then}{\unskip\nobreakspace$\rightarrow$\space}
+
+\begin{document}
+\begin{tikzpicture}[node distance=5mm]
+
+% ---- Generic sections, in reading order ---------------------------------
+\node[sec] (abs) {\Sec{Abstract}{problem \then approach \then principal result
+  \then interpretation; one paragraph unless the venue sets headings}};
+\node[sec, below=of abs] (intro) {\Sec{Introduction}{context \then gap \then aim
+  \then approach. Related work lives here: cite and connect studies, compare
+  their limits, end on the gap}};
+\node[sec, below=of intro] (meth) {\Sec{Methods}{data \then design \then procedure
+  \then tools \then estimand and evaluation; detailed enough to repeat}};
+\node[sec, below=of meth] (res) {\Sec{Results}{findings with uncertainty and
+  display items; each analysis points to its Methods subsection}};
+\node[sec, below=of res] (disc) {\Sec{Discussion}{interpret \then prior work
+  \then limitations \then implications and next tests}};
+\node[sec, below=of disc] (conc) {\Sec{Conclusion}{only where the venue has one;
+  restate the contribution, no new results}};
+\node[sec=green, below=of conc] (back) {\Sec{Back matter}{data and code
+  availability, funders and grant numbers, author contributions}};
+\foreach \a/\b in {abs/intro, intro/meth, meth/res, res/disc, disc/conc, conc/back}
+  \draw[flow] (\a) -- (\b);
+\begin{scope}[on background layer]
+  \node[group, fit=(abs)(back)] (generic) {};
+\end{scope}
+\node[gtitle] at (generic.north west) {Every article};
+
+% ---- Venue section orders -----------------------------------------------
+\node[venue, anchor=north east] (nmeth) at ($(generic.north west)+(-9mm,0)$) {%
+  \textbf{\small Nature Methods}\\[0.3mm]
+  {\itshape Article, Brief Communication}\\[1.5mm]
+  1\enspace Abstract: one paragraph, no references\\[0.8mm]
+  2\enspace Introduction, no heading\\[0.8mm]
+  3\enspace Results, with subheadings\\[0.8mm]
+  4\enspace Discussion\\[0.8mm]
+  5\enspace Methods, last\\[0.8mm]
+  6\enspace Data and Code availability\\[0.8mm]
+  7\enspace Reporting Summary\\[1.5mm]
+  No Conclusion section.};
+
+\node[venue, anchor=north west] (bioinf) at ($(generic.north east)+(9mm,0)$) {%
+  \textbf{\small Bioinformatics}\\[0.3mm]
+  {\itshape Original Paper, Application Note}\\[1.5mm]
+  Abstract with headings: Motivation, Results, Availability and
+  implementation, Contact, Supplementary information\\[1.5mm]
+  1\enspace Introduction\\[0.8mm]
+  2\enspace Methods (or System and methods)\\[0.8mm]
+  3\enspace Results\\[0.8mm]
+  4\enspace Discussion\\[0.8mm]
+  5\enspace Conclusion, optional\\[1.5mm]
+  Data availability statement; an Application Note states software
+  availability.};
+
+% ---- Sentence and submission checks -------------------------------------
+\node[check=82mm, anchor=north west] (sent)
+  at ($(nmeth.west |- generic.south)+(0,-11mm)$) {%
+  One idea per sentence; most under 30 words, length varied below that.
+  Numbers, not \emph{some, many, often}. \emph{This} takes a noun.
+  One term per concept, also in the supplement. Active voice where clear.
+  Minimise acronyms. No AI filler (\emph{deslop} skill).};
+\node[check=82mm, anchor=north east] (subm)
+  at ($(bioinf.east |- generic.south)+(0,-11mm)$) {%
+  Every figure, supplementary figure and table cited, in order. Results
+  point to Methods subsections. Affiliations, funders and grant numbers
+  present. One English variant. Spell-checked.};
+\node[gtitle] at (sent.north west) {Every sentence};
+\node[gtitle] at (subm.north west) {Before submission};
+
+\node[font=\footnotesize, text=ink!70, anchor=north west, align=left,
+  text width=180mm]
+  at ($(sent.south west)+(0,-3mm)$)
+  {Arrows: reading order. Word, display-item and reference limits: current
+   author instructions. Source: \texttt{rules/scientific-writing.mdc}.};
+\end{tikzpicture}
+\end{document}

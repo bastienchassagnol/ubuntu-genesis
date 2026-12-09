@@ -130,6 +130,23 @@ looks like, why it reads as AI, fix.
   repeated claims between Abstract, Introduction and Discussion to the
   minimum the venue needs.
 
+## Bare back-references
+
+- Looks like: a sentence opening with "It", "This", "They" or "Their" whose
+  referent sits in the previous sentence ("This improves calibration.").
+- Why: the reader has to guess which of several nouns is meant.
+- Fix: *this* or *these* plus a noun ("This correction improves calibration"),
+  or repeat the noun.
+
+## Synonym drift
+
+- Looks like: one object named several ways ("cohort", "sample",
+  "population"; "data set" and "dataset"), or main text and supplement using
+  different terms.
+- Why: readers assume a new word names a new thing.
+- Fix: pick one term, define it once, use it everywhere, including captions
+  and the supplement.
+
 ## Fractal summaries
 
 - Looks like: "In this section we will... [content]... In summary, we have

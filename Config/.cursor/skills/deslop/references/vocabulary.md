@@ -52,6 +52,14 @@ it reads as AI, and the fix. Domain terms ("weighted interval score",
 - Also check "simply" and "just" in package documentation: they disparage a
   user who finds the step hard ("simply call `fit()`").
 
+## Vague quantifiers
+
+- Looks like: "some", "a few", "several", "many", "numerous", "most", "a lot
+  of", "often", "frequently", "rarely".
+- Why: they hide a count the authors usually have.
+- Fix: give the number with its denominator ("12 of 40 samples", "in 3 of 5
+  runs"). If the number is not in the text, add `[CHECK]`.
+
 ## AI vocabulary
 
 Words overrepresented in model output. Replace with a plain term.

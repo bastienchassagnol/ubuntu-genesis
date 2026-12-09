@@ -8,6 +8,8 @@ Git source of truth for the **rules** (`rules/*.mdc`) and **skills**
 
 ![Skills and their reference files](../../assets/agents/skills-map.svg)
 
+![Article structure for Nature Methods and Bioinformatics, from the scientific-writing rule](article-structure.svg)
+
 ## Rules (`rules/`)
 
 | Rule | Loads | Role |
@@ -82,6 +84,9 @@ export AGENT_BUNDLE_ROOT="/path/to/ubuntu-genesis/Config/.cursor"
 
 ## Also in this folder
 
+- `article-structure.tex`: source of the article-structure map
+  (`article-structure-edit.svg` editable, `article-structure.svg` portable);
+  keep it in step with `rules/scientific-writing.mdc`.
 - `code-knowledge/`: CodeGraph template and Graphify milestone scripts.
 - `Code/User/`: VS Code / Cursor settings and keybindings templates.
 - `extensions/list.txt`: editor extension IDs.

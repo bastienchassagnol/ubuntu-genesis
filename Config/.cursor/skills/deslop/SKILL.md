@@ -58,6 +58,12 @@ scope; do not apply the rules there.
      never invent or complete them.
    - **Inference:** association is not worded as causation; non-significance
      is not worded as equivalence; speculation is labelled.
+   - **Cross-references:** every figure, supplementary figure, table and
+     supplementary table is cited in the text, in numbering order; Results
+     point to their Methods subsections.
+   - **Front and back matter:** author affiliations, and acknowledgements
+     naming every funder and grant number, come from the authors; flag gaps.
+     Spell-check the prose.
    - **Reporting guideline:** name the one that matches the design (CONSORT,
      STROBE, PRISMA, ARRIVE, TRIPOD, MIQE, ...; current version from the
      EQUATOR Network) and flag missing items.
@@ -85,7 +91,8 @@ scope; do not apply the rules there.
   package or function as subject in documentation. Passive is acceptable in
   Methods when the actor is the authors or is irrelevant.
 - Cite named work; no "studies have shown" without a key.
-- Vary sentence length; no em dashes; no bold-first bullets; no unicode arrows.
+- One idea per sentence; most sentences under 30 words, length varied below
+  that. No em dashes; no bold-first bullets; no unicode arrows.
 - State each point once; no signposted summaries ("In conclusion").
 - Do not anthropomorphise models or data; do not casualise statistical
   reporting.
@@ -101,6 +108,10 @@ scope; do not apply the rules there.
 - "Not X, it is Y", or a self-posed question answered at once? State Y.
 - Three similar sentences or exactly three items? Merge or use the true count.
 - Vague declarative ("The implications are significant")? Name the implication.
+- Sentence over 30 words, or carrying two ideas? Split.
+- Bare *It/This/They* pointing back? Name the noun.
+- Vague quantifier ("some", "many", "often")? Give the number or `[CHECK]`.
+- Same object named two ways, or main text and supplement disagree? One term.
 - Meta-joiners ("In this section we will...")? Delete.
 - Same claim made in several places? Keep one.
 - Marketing adjectives in documentation ("powerful", "seamless")? Say what the
