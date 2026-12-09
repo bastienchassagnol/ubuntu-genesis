@@ -10,6 +10,10 @@ Provenance: [holtzy/dataviz-skills/ggplot2](https://github.com/holtzy/dataviz-sk
 - Export: **`ragg::agg_png`** or **`svglite::svglite`** via `ggsave()`; explicit width, height, dpi.
 - Colours: the colour roles below and `colour-palettes.md` before ad hoc scales.
 - Distributions: **`ggdist`** raincloud / half-eye when shape matters (chart-chooser).
+- Intervals: **`ggdist::geom_pointinterval()`** with `.width` of 0.50, 0.90 and
+  0.95 (three nested thicknesses). One interval only: `geom_pointrange()`.
+  Along a covariate: `geom_lineribbon()`. The distribution is the question:
+  `stat_halfeye()`. Not `geom_errorbar()` by default.
 
 ## Conventions
 

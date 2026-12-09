@@ -38,8 +38,16 @@ format:
   revealjs:
     theme: [default, styles.scss]
     slide-number: true
+    navigation-mode: vertical
+    simplemenu:
+      barhtml:
+        header: "<div class='menubar'><ul class='menu'></ul></div>"
+    revealjs-plugins:
+      - simplemenu
 ---
 ```
+
+Install the menubar once, from the project root, before the first render: `quarto add martinomagnifico/quarto-simplemenu` ([Simplemenu](https://github.com/Martinomagnifico/quarto-simplemenu)). `navigation-mode: vertical` is the [vertical slide](https://quarto.org/docs/presentations/revealjs/advanced.html#vertical-slides) default: `#` is a horizontal section, `##` is a slide in that stack.
 
 ```scss
 /*-- scss:defaults --*/
@@ -62,6 +70,12 @@ format:
     code-line-numbers: true
     code-overflow: wrap
     fig-align: center
+    navigation-mode: vertical
+    simplemenu:
+      barhtml:
+        header: "<div class='menubar'><ul class='menu'></ul></div>"
+    revealjs-plugins:
+      - simplemenu
 ```
 
 Bump font sizes early (most decks are too small) — see `theme-sizes.md`.
@@ -78,5 +92,5 @@ format:
 
 ## Gotchas
 
-- A `#` heading makes a section divider slide; `##` makes a content slide. Mixing them structures the deck.
+- With `navigation-mode: vertical`, a `#` heading is a horizontal section and a `##` heading is a slide in that vertical stack. Mark the first slide of a stack with `{data-stack-name="Name"}` so Simplemenu can label the menubar.
 - The title slide is auto-generated from YAML metadata; see `core-title-slide.md` to customize or disable it.

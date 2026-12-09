@@ -33,6 +33,12 @@ title: "My talk"
 format:
   revealjs:
     theme: [default, styles.scss]
+    navigation-mode: vertical
+    simplemenu:
+      barhtml:
+        header: "<div class='menubar'><ul class='menu'></ul></div>"
+    revealjs-plugins:
+      - simplemenu
 ---
 
 ## First slide
@@ -51,7 +57,7 @@ Render with `quarto render deck.qmd` or preview live with `quarto preview deck.q
 
 ## Basic syntax
 
-- A level-2 heading (`##`) starts a new slide. A level-1 heading (`#`) starts a section divider.
+- With the default `navigation-mode: vertical`, a level-1 heading (`#`) is a horizontal section and a level-2 heading (`##`) is a slide in that vertical stack. Give the first slide of a stack `data-stack-name` so Simplemenu can label it.
 - Body content is plain Markdown: lists, `**bold**`, `[links](...)`, images, code fences.
 - Fenced divs `::: {.class}` attach classes/attributes to a block; inline `[text]{.class}` to a span.
 - Slide-level attributes go on the heading: `## Title {.center background-color="#222"}`.
@@ -140,6 +146,7 @@ Read these first for most tasks.
 |---|---|
 | Drag-to-reposition elements (`editable`) | `references/extension-editable.md` |
 | IDE-window code blocks (`codewindow`) | `references/extension-codewindow.md` |
+| Section menubar (`simplemenu`) | install below; [repository](https://github.com/Martinomagnifico/quarto-simplemenu) |
 
 ## Miscellaneous
 
@@ -161,6 +168,16 @@ Read these first for most tasks.
 
 Full React/Next.js applications live outside Quarto; see **data-visualisation**
 `references/libraries.md` step 7.
+
+## Default deck
+
+On a new reveal.js project, install [Simplemenu](https://github.com/Martinomagnifico/quarto-simplemenu) once from the project root:
+
+```bash
+quarto add martinomagnifico/quarto-simplemenu
+```
+
+The deck YAML sets `navigation-mode: vertical` ([vertical slides](https://quarto.org/docs/presentations/revealjs/advanced.html#vertical-slides)) and loads Simplemenu, which builds the menubar from the top-level sections. `#` is the horizontal section; `##` is a slide in that vertical stack. Put `{data-stack-name="Section"}` on the first `##` of a stack, or `{data-name="Section"}` on a lone `#` slide. Edge controls appear when vertical mode is on. Quarto's own warning still holds: a reader who only uses the left and right arrows misses the vertical slides, which is why the menubar is on by default. Leave `controls-layout` at the edge default when the deck has a logo (bottom-right controls occupy the same corner).
 
 ## Rules of thumb
 
