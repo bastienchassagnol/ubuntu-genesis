@@ -39,6 +39,15 @@ Optional: copy or adapt `codegraph.json` from
 [`Config/.cursor/code-knowledge/templates/codegraph.json`](../code-knowledge/templates/codegraph.json).
 Restart Cursor / Claude Code after the first `codegraph install`.
 
+## Figure raster → SVG (no GPU on login nodes)
+
+In an analysis repo, copy
+[`code-knowledge/scripts/bootstrap-unlimited-svg.sh`](../code-knowledge/scripts/bootstrap-unlimited-svg.sh),
+run `bootstrap-trace.sh` (VTracer via `uv`), or use Claude Code with the
+template prompt. Unlimited-SVG GPU infer belongs on a GPU node; HF Space only
+for non-confidential rasters. See
+[`templates/unlimited-svg/README.md`](../code-knowledge/templates/unlimited-svg/README.md).
+
 ## Routine
 
 ```bash

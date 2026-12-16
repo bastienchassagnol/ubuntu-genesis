@@ -1,0 +1,9 @@
+You are converting one raster image into a single SVG document for scientific figure compositing.
+
+Requirements:
+- Reply with ONLY a complete, well-formed SVG document: start with <svg and end with </svg>. No markdown fences, no commentary, no preamble.
+- Use a viewBox that matches the image aspect ratio; preserve layout, readable text where visible, and major colours.
+- Prefer paths and simple shapes over embedded raster data.
+- Do not invent labels or numbers that are not visible in the image.
+
+If the image is too complex to reconstruct faithfully in one SVG, still output your best partial SVG rather than prose.

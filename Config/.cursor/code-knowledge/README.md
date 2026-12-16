@@ -33,6 +33,14 @@ graphify-out/
 Copies [`templates/codegraph.json`](templates/codegraph.json) when missing.
 Optionally installs the DESCRIPTION milestone hook (interactive).
 
+**Raster → SVG (figure compositing):** copy per-repo scripts with
+
+```bash
+./Config/.cursor/code-knowledge/scripts/bootstrap-unlimited-svg.sh
+```
+
+See [`templates/unlimited-svg/README.md`](templates/unlimited-svg/README.md).
+
 ## Agents
 
 Routing is in `code-intelligence.mdc`. Laptop edits in `~/.claude/` →
