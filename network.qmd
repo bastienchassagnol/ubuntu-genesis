@@ -22,29 +22,77 @@ IPv6 is newer, but not universally supported:
 
 ### Symptom: Wi-Fi connects, but some websites fail
 
-On Ubuntu **24.04 (Noble)**, NetworkManager may show the link as connected while `ip` lists **only IPv6** addresses. Sites that need IPv4 (or that resolve poorly without it) then fail — e.g. `curl https://github.com` or `curl https://onedrive.live.com` hang or return *Cannot connect*. Eduroam or a phone hotspot often work; some home routers (e.g. Orange Livebox) expose the bug clearly.
+NetworkManager shows the link as connected, but `ip` lists **only IPv6** addresses. Sites with an IPv6 address still load (Google, Wikipedia). IPv4-only sites time out or return *Cannot connect*: GitHub, OneDrive, many news sites. Eduroam or a phone hotspot often work, while some home networks fail every time, for example an Orange Livebox reached through a Wi-Fi range extender. The cause depends on the Ubuntu release:
+
+| Ubuntu | DHCP client used by NetworkManager | Failure | Fix |
+|------------------|------------------|------------------|------------------|
+| 26.04 | internal (`dhclient` is no longer used) | the client ignores the server's `DHCPOFFER` | @sec-network-fix-2604 |
+| 24.04 (Noble) | `dhclient`, forced by our earlier patch | AppArmor blocks `nm-dhcp-helper` | @sec-network-fix-2404 |
+
+### Diagnose {#sec-network-diagnose}
+
+```{#lst-diagnose-dhcp4 .bash lst-cap="Check IPv4, the DHCP client in use and the DHCP exchange"}
+ip -br addr show <iface>                                   # e.g. wlp2s0f0: only IPv6 addresses?
+curl -4 -sI --max-time 8 https://github.com | head -1      # IPv4: times out
+curl -6 -sI --max-time 8 https://www.google.com | head -1  # IPv6: HTTP/2 200
+journalctl -b -u NetworkManager | grep -E "dhcp: init|dhcp4 .*no lease"
+sudo tcpdump -ni <iface> -vv 'udp port 67 or udp port 68' | grep -E 'DHCP-Message|Your-IP'
+```
+
+-   `Using DHCP client 'internal'`, `no lease`, and `tcpdump` printing `Discover`, `Offer`, `Discover`, `Offer`, ... with no `Request`: the offer reaches the computer and NetworkManager ignores it. Apply @sec-network-fix-2604.
+-   No `Offer` at all: the router or the extender does not answer. Restart both before changing the computer.
+-   `Using DHCP client 'dhclient'` and `apparmor="DENIED"` lines for `nm-dhcp-helper` in `journalctl -k`: Ubuntu 24.04, see @sec-network-fix-2404.
+
+### Ubuntu 26.04: NetworkManager ignores the DHCP offer {#sec-network-fix-2604}
+
+**Root cause:** NetworkManager 1.54 (Ubuntu 26.04) obtains IPv4 addresses with its internal DHCP client. On some networks this client never accepts the server's answer: the offer arrives intact (valid checksum, addressed to the computer's MAC) but the client keeps sending `DHCPDISCOVER` and gives up after 45 s with `no lease`. The ISC `dhclient` gets a lease on the same link within a second, and Android phones do too, so the router is not at fault. IPv6 uses a different mechanism (router advertisements), which is why IPv6-capable sites keep working.
+
+**Fix:** give the affected Wi-Fi profile a fixed IPv4 address, namely the address the DHCP server offers. The script in @lst-fix-nm-dhcp4-static (file: [`assets/ubuntu/fix-nm-dhcp4-static.sh`](assets/ubuntu/fix-nm-dhcp4-static.sh)):
+
+1.  reconnects the profile on DHCP and reads the offered address, netmask, gateway and DNS servers with `tcpdump`; it stops without changes if the network is not affected;
+2.  writes them to the profile (`ipv4.method manual`), only for this network: other Wi-Fi profiles keep DHCP;
+3.  keeps the change only if an IPv4-only site (GitHub) answers, and otherwise puts the profile back on DHCP;
+4.  with `--remove-old-fix`, purges `isc-dhcp-client` and the Ubuntu 24.04 patch (@sec-network-fix-2404), which NetworkManager no longer uses.
+
+```{#lst-run-fix-nm-dhcp4 .bash lst-cap="Give the affected Wi-Fi profile a fixed IPv4 address"}
+nmcli -t -f NAME,TYPE con show            # name of the Wi-Fi profile
+chmod +x assets/ubuntu/fix-nm-dhcp4-static.sh
+sudo ./assets/ubuntu/fix-nm-dhcp4-static.sh "<profile>" --remove-old-fix
+```
+
+```{#lst-fix-nm-dhcp4-static .bash lst-cap="fix-nm-dhcp4-static.sh — fixed IPv4 address for a profile whose DHCP offers NetworkManager ignores"}
+{{< include assets/ubuntu/fix-nm-dhcp4-static.sh >}}
+```
+
+Then:
+
+1.  **Reserve the address in the router** (Livebox: `http://192.168.1.1` → *Network* → *DHCP*), so that the router never gives it to another device.
+2.  Check the result:
+
+```bash
+ip -br addr show <iface>                              # the fixed IPv4 address is listed
+ping -4 -c 2 1.1.1.1                                  # "64 bytes from 1.1.1.1 ..."
+curl -4 -sI --max-time 8 https://github.com | head -1 # "HTTP/2 200"
+```
+
+The setting survives reboots: on Ubuntu desktop, `nmcli` stores profiles in `/etc/netplan/90-NM-<uuid>.yaml`. To go back to DHCP once NetworkManager is fixed, run the script with `--revert`.
+
+::: {.callout-warning title="Before and after each Ubuntu upgrade: re-check network patches"}
+**Why the upgrade from 24.04 to 26.04 broke our previous patch.** The 24.04 fix (@sec-network-fix-2404) did not repair NetworkManager itself. It forced NetworkManager to use the ISC `dhclient` (`dhcp=dhclient` in `/etc/NetworkManager/conf.d/dhcp-client.conf`) and patched the AppArmor profile of `dhclient`. Both pieces rest on `dhclient`, which ISC stopped maintaining in 2022 (4.4.3-P1 is the last release). NetworkManager 1.54 in Ubuntu 26.04 no longer runs it, even when the package is installed: the journal shows `DHCP client 'dhclient' not available` then `Using DHCP client 'internal'`. The patch therefore became dead configuration, without any error message, and the internal client met the bug described in @sec-network-fix-2604.
+
+**What to do at each upgrade:**
+
+1.  Before upgrading, list local network patches: drop-ins in `/etc/NetworkManager/conf.d/`, edited AppArmor profiles (`/etc/apparmor.d/*.bak.*`), fixed addresses (`nmcli -f NAME,TYPE con show` then `nmcli -g ipv4.method con show "<profile>"`).
+2.  After upgrading, check which DHCP client runs: `journalctl -b -u NetworkManager | grep "dhcp: init"`. A `not available` warning means a patch is overriding a default that no longer exists: remove it.
+3.  Re-run the checks of @lst-diagnose-dhcp4 on each network you use (home, eduroam, hotspot).
+4.  Try `--revert` on the fixed address: if NetworkManager now gets a lease, keep DHCP and remove the fixed address.
+5.  Prefer fixes tied to one profile (`nmcli con mod`) over global configuration; they are easy to list and to undo.
+:::
+
+### Ubuntu 24.04 (historical): AppArmor blocks dhclient's helper {#sec-network-fix-2404}
 
 **Root cause (not “IPv6-only router”):** under Noble, NetworkManager’s DHCP helper lives at `/usr/libexec/nm-dhcp-helper`, but the stock AppArmor profile for `dhclient` still allows only the old path `/usr/lib/NetworkManager/nm-dhcp-helper`. `dhclient` obtains a lease (`DHCPOFFER` / `DHCPACK`), then AppArmor **denies** the helper → NetworkManager never applies IPv4^[See @fig-nm-dhcp-apparmor and Launchpad bugs [#2083017](https://bugs.launchpad.net/ubuntu/+source/apparmor/+bug/2083017), [#2116733](https://bugs.launchpad.net/ubuntu/+source/network-manager/+bug/2116733).]
 
-
 ![Wi-Fi DHCP under Ubuntu Noble: AppArmor blocks the moved nm-dhcp-helper until the profile is patched](assets/ubuntu/nm-dhcp-apparmor-noble.png){#fig-nm-dhcp-apparmor}
 
-### Permanent fix
-
-1.  Run @lst-run-fix-nm-dhcp. The script in @lst-fix-nm-dhcp-apparmor (file: [`assets/ubuntu/fix-nm-dhcp-apparmor.sh`](assets/ubuntu/fix-nm-dhcp-apparmor.sh)) patches `/etc/apparmor.d/sbin.dhclient` for `/usr/libexec/nm-dhcp-helper`, sets NetworkManager to `dhcp=dhclient`, softens Wi-Fi powersave, reloads AppArmor, and restarts NetworkManager.
-
-```{#lst-run-fix-nm-dhcp .bash lst-cap="Make the AppArmor DHCP fix executable and run it"}
-chmod +x assets/ubuntu/fix-nm-dhcp-apparmor.sh
-sudo ./assets/ubuntu/fix-nm-dhcp-apparmor.sh
-```
-
-```{#lst-fix-nm-dhcp-apparmor .bash include="assets/ubuntu/fix-nm-dhcp-apparmor.sh" lst-cap="fix-nm-dhcp-apparmor.sh — allow /usr/libexec/nm-dhcp-helper under AppArmor"}
-```
-
-1.  Reconnect to the Wi-Fi network using the GUI, then check the success of the patch:
-
-```bash
-ip -br addr show <wifi-network-name> # e.g. wlp2s0f0
-ping -4 -c 2 1.1.1.1 # should return "64 bytes from 1.1.1.1: icmp_seq=1 ttl=55 time=1.24 ms"
-curl -4 -sI --max-time 8 https://github.com | head -3 # should return "HTTP/2 200"
-```
+The fix patched `/etc/apparmor.d/sbin.dhclient` for `/usr/libexec/nm-dhcp-helper` and set NetworkManager to `dhcp=dhclient`. It applies to Ubuntu 24.04 only; the script is kept in the repository history: [`fix-nm-dhcp-apparmor.sh`](https://github.com/bastienchassagnol/ubuntu-genesis/blob/f836dea/assets/ubuntu/fix-nm-dhcp-apparmor.sh). Do not run it on Ubuntu 26.04 (see the warning above).
