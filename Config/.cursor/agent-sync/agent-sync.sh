@@ -11,6 +11,8 @@ CURSOR_RULES="${HOME}/.cursor/rules"
 CURSOR_SKILLS="${HOME}/.cursor/skills"
 CLAUDE_RULES="${HOME}/.claude/rules"
 CLAUDE_SKILLS="${HOME}/.claude/skills"
+BIB_HOME="${HOME}/.local/share/curate_bibliography"
+BIB_SRC="$(cd "${BUNDLE_ROOT}/../.." && pwd)/scripts/curate_bibliography"
 
 log() { printf 'agent-sync: %s\n' "$*" >&2; }
 die() { log "ERROR: $*"; exit 1; }
@@ -127,12 +129,30 @@ install_skills() {
   prune_dir "${CLAUDE_SKILLS}" dir "${LEGACY_SKILLS}" "${names[@]}"
 }
 
+install_bibliography() {
+  [[ -d "${BIB_SRC}" ]] || die "missing ${BIB_SRC}"
+  mkdir -p "${BIB_HOME}" "${HOME}/.cursor" "${HOME}/.claude"
+  rsync -a --delete --no-links \
+    --exclude '.git' --exclude '__pycache__' --exclude '.venv' \
+    --exclude '.ruff_cache' --exclude 'bib-enrichment.json' \
+    --exclude 'zotero-add-report.json' \
+    "${BIB_SRC}/" "${BIB_HOME}/"
+  ln -sfn "${BIB_HOME}" "${HOME}/.cursor/curate_bibliography"
+  ln -sfn "${BIB_HOME}" "${HOME}/.claude/curate_bibliography"
+  if command -v uv >/dev/null 2>&1; then
+    (cd "${BIB_HOME}" && uv sync --quiet) || log "WARN: uv sync failed in ${BIB_HOME}"
+  else
+    log "WARN: uv not found; bibliography enrichment needs uv sync in ${BIB_HOME}"
+  fi
+}
+
 cmd_install_user() {
   acquire_lock
   [[ -d "${BUNDLE_ROOT}/rules" ]] || die "missing ${BUNDLE_ROOT}/rules"
   install_rules
   install_skills
-  log "install-user: deployed rules and vendored skills from ${BUNDLE_ROOT}"
+  install_bibliography
+  log "install-user: deployed rules, vendored skills and bibliography tools from ${BUNDLE_ROOT}"
 }
 
 # Publish home changes back into the bundle (does not git commit).
@@ -219,6 +239,17 @@ cmd_verify() {
   done
   if [[ -d "${HOME}/.cursor/skills-cursor/data-visualisation" ]]; then
     fail "built-in skills-cursor/data-visualisation should not exist"
+  fi
+  if [[ -d "${BIB_SRC}" ]]; then
+    diff -rq --exclude __pycache__ --exclude .git --exclude .venv \
+      --exclude .ruff_cache --exclude bib-enrichment.json \
+      --exclude zotero-add-report.json \
+      "${BIB_SRC}" "${BIB_HOME}" >/dev/null 2>&1 \
+      || fail "${BIB_HOME} missing or differs (run install-user)"
+    [[ "$(readlink -f "${HOME}/.cursor/curate_bibliography" || true)" == "$(readlink -f "${BIB_HOME}")" ]] \
+      || fail "${HOME}/.cursor/curate_bibliography should point at ${BIB_HOME}"
+    [[ "$(readlink -f "${HOME}/.claude/curate_bibliography" || true)" == "$(readlink -f "${BIB_HOME}")" ]] \
+      || fail "${HOME}/.claude/curate_bibliography should point at ${BIB_HOME}"
   fi
   local proj_root="${AGENT_PROJECT_ROOT:-}"
   if [[ -z "${proj_root}" ]] && command -v git >/dev/null 2>&1; then
@@ -341,7 +372,8 @@ usage() {
 Usage: $(basename "$0") <command>
 
 Commands:
-  install-user       Deploy bundle rules/skills to ~/.cursor and ~/.claude
+  install-user       Deploy bundle rules/skills and bibliography tools
+                     to ~/.cursor, ~/.claude and ~/.local/share/curate_bibliography
   publish            Copy vendored home changes back into Config/.cursor
   verify             Smoke test (exit 1 on failure)
   install-project [ROOT]   Symlink ROOT/.cursor to the bundle, or copy the

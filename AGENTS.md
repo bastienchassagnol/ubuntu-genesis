@@ -20,8 +20,9 @@ not the DeCovarT package.
 - `docs/` is rendered HTML, gitignored; GitHub Actions publishes `gh-pages`.
 - Bibliography: page-level `.bib` files for now; a site-wide split will be
   `bibliography/packages.bib` + `bibliography/REFERENCES.bib`. Curate exported
-  literature with `bib_enrich.py` from `scripts/curate_bibliography/`
-  (installed by `scripts/install_curate_bibliography.sh`), not
+  literature with `bib_enrich.py` from `~/.local/share/curate_bibliography/`
+  (installed by `agent-sync install-user` or
+  `scripts/install_curate_bibliography.sh`), not
   `check_bibliography.py --clean` (package layouts only).
 
 ## Agent bundle

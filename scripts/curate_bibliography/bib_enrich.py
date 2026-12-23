@@ -3,18 +3,19 @@
 
 Non-interactive CLI intended for Cursor agents and pre-commit workflows.
 
-Dependencies come from the uv project in scripts/curate_bibliography/
-(pyproject.toml, uv.lock; the .venv is git-ignored).
+Dependencies come from the user-level uv project
+~/.local/share/curate_bibliography (pyproject.toml, uv.lock; the .venv is
+local).
 
 Examples:
-  uv run --project scripts/curate_bibliography \\
-    python scripts/curate_bibliography/bib_enrich.py inst/REFERENCES.bib \\
-    --write --backup --min-score 92 --report scripts/curate_bibliography/bib-enrichment.json
+  uv run --project ~/.local/share/curate_bibliography \\
+    python ~/.local/share/curate_bibliography/bib_enrich.py inst/REFERENCES.bib \\
+    --write --backup --min-score 92 --report bib-enrichment.json
 
   # dry-run (report only):
-  uv run --project scripts/curate_bibliography \\
-    python scripts/curate_bibliography/bib_enrich.py inst/REFERENCES.bib \\
-    --report scripts/curate_bibliography/bib-enrichment.json
+  uv run --project ~/.local/share/curate_bibliography \\
+    python ~/.local/share/curate_bibliography/bib_enrich.py inst/REFERENCES.bib \\
+    --report bib-enrichment.json
 """
 
 from __future__ import annotations

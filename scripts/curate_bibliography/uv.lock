@@ -40,7 +40,7 @@ wheels = [
 ]
 
 [[package]]
-name = "decovart-curate-bibliography"
+name = "curate-bibliography"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

@@ -10,11 +10,11 @@ Credentials: ~/.zotc/library (user library ID) and ~/.zotc/api-key.
 Polite-pool contact for Crossref/OpenAlex: env ZOTERO_CONTACT_EMAIL (optional).
 
 Examples:
-  uv run --project scripts/curate_bibliography \\
-    python scripts/curate_bibliography/zotero_add.py dois.csv
-  uv run --project scripts/curate_bibliography \\
-    python scripts/curate_bibliography/zotero_add.py dois.csv --write \\
-    --report scripts/curate_bibliography/zotero-add-report.json
+  uv run --project ~/.local/share/curate_bibliography \\
+    python ~/.local/share/curate_bibliography/zotero_add.py dois.csv
+  uv run --project ~/.local/share/curate_bibliography \\
+    python ~/.local/share/curate_bibliography/zotero_add.py dois.csv --write \\
+    --report zotero-add-report.json
 
 CSV columns: doi,collection_key (header required).
 """

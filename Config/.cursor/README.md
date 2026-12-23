@@ -58,7 +58,7 @@ are never vendored or touched by `agent-sync`.
 
 ```bash
 export AGENT_BUNDLE_ROOT="/path/to/ubuntu-genesis/Config/.cursor"
-"$AGENT_BUNDLE_ROOT/agent-sync/agent-sync.sh" install-user      # ~/.cursor and ~/.claude
+"$AGENT_BUNDLE_ROOT/agent-sync/agent-sync.sh" install-user      # ~/.cursor, ~/.claude, bibliography tools
 "$AGENT_BUNDLE_ROOT/agent-sync/agent-sync.sh" verify            # every rule and skill identical
 "$AGENT_BUNDLE_ROOT/agent-sync/agent-sync.sh" install-project R # packs from R/AGENTS.md
 "$AGENT_BUNDLE_ROOT/agent-sync/agent-sync.sh" publish           # home edits back into the bundle
@@ -66,8 +66,10 @@ export AGENT_BUNDLE_ROOT="/path/to/ubuntu-genesis/Config/.cursor"
 
 - `install-user` copies every rule and skill and records them in
   `.agent-sync-manifest`; a rule or skill removed from the bundle is removed
-  from both homes on the next run. Unmanaged entries (Firecrawl symlinks,
-  `synced/`, your own files) are never touched.
+  from both homes on the next run. It also deploys `scripts/curate_bibliography`
+  to `~/.local/share/curate_bibliography` and points both homes at that
+  directory. Unmanaged entries (Firecrawl symlinks, `synced/`, your own files)
+  are never touched.
 - `install-project` reads the `yaml` block of the repository's `AGENTS.md`
   (`packs:` from `agent-sync/agent-packs.yaml`, `project_rules: copy` or
   `symlink`). Copy mode writes `.cursor/rules/*.mdc` and `.claude/rules/*.md`,
